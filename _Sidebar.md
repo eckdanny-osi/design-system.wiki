@@ -6,7 +6,7 @@
 * Wood Duck Pattern Library
 * Content Guide
 
-**The CWDS Experience Design Team**
+**CWDS Experience Design Team Charter**
 
 * Purpose
 * Perception
