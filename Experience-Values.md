@@ -5,6 +5,7 @@ As we design CWDS -NS, we will seek solutions that support the following experie
 * Allow me to easily understand information in relation to the child I am serving.
 * Make it easy to understand how children relate to other people or actions in the system
 
+
 **Support good social work**
 * The less time I spend on computer tasks, the more time I have to spend with children and families
 * Reduce repeated tasks 
@@ -12,12 +13,14 @@ As we design CWDS -NS, we will seek solutions that support the following experie
 * Help me prioritize my work better
 * Help me communicate better so I can coordinate better with my partners in any specific child’s care. Make it easy for my colleagues and supervisors to understand what I’m working on. Help me forward information quickly to better support any team-based or supervisor-required decision making
 
+
 **Value data and the information used to make better decisions.** 
 * Help me enter data accurately
 * Help me access data and trust that it is accurate. Make it accurate.
 * Let data tell a story so I understand and can apply its meaning better
 * Allow me to correct inaccurate data when I see it in a record
 * Integrate data from SAFE measures system so that I make better, informed decisions
+
 
 **Allow work where and when it needs to be done. Make it easy to use.**
 * Make my fieldwork easy to do on my smartphone, tablet, or laptop
