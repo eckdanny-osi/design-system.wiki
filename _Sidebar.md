@@ -3,10 +3,10 @@
 * Vision
 * Experience Values
 * Who are the "Users?"
-* Wood Duck Pattern Library
+* "Wood Duck": Our Pattern Library
 * Content Guide
 
-## CWDS Experience Design Team Charter**
+## CWDS Experience Design Team
 
 * Purpose
 * Perception
