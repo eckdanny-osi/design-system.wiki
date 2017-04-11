@@ -1,4 +1,4 @@
-**Designing CWDS-NS**
+## Designing CWDS-NS
 
 * Vision
 * Experience Values
@@ -6,7 +6,7 @@
 * Wood Duck Pattern Library
 * Content Guide
 
-**CWDS Experience Design Team Charter**
+## CWDS Experience Design Team Charter**
 
 * Purpose
 * Perception
