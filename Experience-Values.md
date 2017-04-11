@@ -1,4 +1,4 @@
-As we design CWDS -NS, we will seek solutions that support the following experiences to support workers.
+As we design CWDS -NS, we will seek solutions that support the following experiences to support workers. The following principles are based on user research and discussions with CWDS Service Managers.
 
 **Keep the child at the center**
 * Keep me focused on how my effort directly or indirectly improves the safety, permanency and well-being of a specific child I am serving.
