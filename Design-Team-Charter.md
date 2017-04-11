@@ -38,21 +38,21 @@ We do the planning, research, and synthesis to understand our users’ needs, go
 We meet regularly to share our work to get structured feedback. We are honest and open giving and receiving feedback. We are open to learning from each other and teaching what we know. 
 
 **3. Create spaces for exploration.** 
-We are aware when we need to explore ideas. We frame problem spaces with quality prompts to foster creative thinking. We create structured or unstructured mental and physical spaces to do just that. 
+We are aware when we need to explore ideas. We frame problem spaces with quality prompts to foster creative thinking. We create structured or unstructured mental and physical spaces to explore ideas. 
 
 We "steal smart." We consider good solutions already in use before inventing our own.
 
 We help our product team and core constituent/stakeholders understand this as part of our process. We involve them when it will yield better ideas.
 
 **4. Follow through on focus and decision making.**
- We hold ourselves accountable to follow through on deliverables. We aware of interdependencies with our product owners and developers. We use time boxing and a spirit of experimentation to help us move forward with decisions. 
+We hold ourselves accountable to follow through on deliverables. We respect the interdependencies with our product owners and developers. We use time boxing and a spirit of experimentation to help us move forward with decisions. 
 
 **5. Iterate and embrace fast failures.**
-We are not afraid to learn something didn't work and  improve it. We seek and respond to honest feedback.
+We are not afraid to learn something didn't work and improve it. We seek and respond to honest feedback.
 
 We use the agile sprint structure to build in retrospection, iteration and improvements.
 
-**6. Validate our work with qualitative and quantitative research.** 
+**6. Validate our work through qualitative and quantitative research.** 
 We hold regular research and/or design critiques with our core constituents and business team members. We perform ongoing research and usability testing to ensure continuous improvement. We study the data of the current system to understand our users’ past behavior and find opportunities to improve data quality going forward.
 
 **7. Work in the open.**  
