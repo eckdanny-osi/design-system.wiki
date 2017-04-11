@@ -98,7 +98,7 @@ Ask us what **process** we will use to address a problem. Ask us how you can sup
 
 Remember **usability testing and feedback sessions** means further design improvements might need to be planned for. 
 
-**Embrace our colocated, cross functional teams.** Excessive redlining and documentation are not needed when we sit next to our developers. When the time comes, let us pair with developers build easy to implement design systems.
+**Embrace our colocated, cross functional teams.** Excessive redlining and documentation are not needed when we sit next to our developers. When the time comes, let us pair with developers to build easy to implement design systems.
 
 
 
