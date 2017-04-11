@@ -63,7 +63,7 @@ We share our work in progress for other teams and the public following this proj
 **8. Respect each others opinions and time.** 
 We listen to each others reasoning and explanations. We run our sessions with clear goals. We come to meetings prepared and on time. 
 
-**9.Work cross-team as one research and design practice.**
+**9. Work cross-team as one research and design practice.**
 Regardless of the different parts we work on, regardless of which contractor we are employed by, regardless of what we did before joining this project, we are one design team that collaborates to ensure we build a holistic, user-centered experience. 
 
 We help our product teams understand we are building a design system that will serve user needs. 
@@ -80,7 +80,7 @@ We help our product teams understand we are building a design system that will s
 * Valued as the “tip of the spear” that ensures development is invested in the right efforts.
 
 
-## How to work with us?
+## How to work with us
 
 **Come to us with problems to solve, not solutions to implement.** We are the stewards of user needs and approach our work as part of holistic design systems.
 
