@@ -10,9 +10,7 @@ As we design CWDS -NS, we will seek solutions that support the following experie
 * Reduce repeated tasks 
 * Show me information that is relevant to what I need to do right now
 * Help me prioritize my work better
-* Help me communicate better so I can coordinate better with my partners in any specific child’s care
- o Make it easy for my colleagues and supervisors to understand what I’m working on
- o Help me forward information quickly to better support any team-based or supervisor-required decision making
+* Help me communicate better so I can coordinate better with my partners in any specific child’s care. Make it easy for my colleagues and supervisors to understand what I’m working on. Help me forward information quickly to better support any team-based or supervisor-required decision making
 
 **Value data and the information used to make better decisions.** 
 * Help me enter data accurately
