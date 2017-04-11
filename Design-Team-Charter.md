@@ -2,7 +2,9 @@
 
 
 
-## Purpose
+
+
+## [Purpose](#purpose)
 
 **The UX Design Team works with Product and Engineering to create effective user-centered solutions for CA Child Welfare Digital Services.**
 
@@ -14,7 +16,7 @@ Not only do we deliver solutions for CWDS-NS, we model our process to our collea
 We work in the open and tell about our process, our wins, and our lessons learned.
 
 
-## Our Focus
+## [Our Focus](#focus)
 
 * User Research 
 * Information Architecture
@@ -26,7 +28,7 @@ We work in the open and tell about our process, our wins, and our lessons learne
 * Design education/outreach
 
 
-## How we work
+## [How we work](#how-we-work)
 We:
 
 **1. Make informed design decisions based on user research, usability testing, data insights, policy, and our professional experience.**
@@ -69,7 +71,7 @@ Regardless of the different parts we work on, regardless of which contractor we 
 We help our product teams understand we are building a design system that will serve user needs. 
 
 
-## We want to be perceived as...
+## [We want to be perceived as...](#perceive)
 
 * Trusted, experience design professionals who are respected for the work we do and the conversations we facilitate. 
 * Informed by user research and data insights. 
@@ -80,7 +82,7 @@ We help our product teams understand we are building a design system that will s
 * Valued as the “tip of the spear” that ensures development is invested in the right efforts.
 
 
-## How to work with us
+## [How to work with us](#how-to-work-with-us)
 
 **Come to us with problems to solve, not solutions to implement.** We are the stewards of user needs and approach our work as part of holistic design systems.
 
