@@ -1,7 +1,7 @@
 ## Designing CWDS-NS
 
-* Vision
-* Experience Values
+* [Vision] (https://github.com/ca-cwds/research-design/wiki)
+* [Experience Values]
 * Who are the "Users?"
 * "Wood Duck": Our Pattern Library
 * Content Guide
