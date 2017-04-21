@@ -3,7 +3,7 @@
 * [Vision](https://github.com/ca-cwds/research-design/wiki)
 * [Experience Values](https://github.com/ca-cwds/research-design/wiki/Experience-Values)
 * Who are the "Users?"
-* "Wood Duck": Our Pattern Library
+* "Wood Duck": our pattern library (https://github.com/ca-cwds/research-design/wiki/pattern-library) 
 * Content Guide
 
 ## CWDS Experience Design Team
