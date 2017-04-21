@@ -23,4 +23,10 @@ Industry Examples
 
 Philosophy and Practice
 * [Atomic Design](http://atomicdesign.bradfrost.com/)
+
+Internal
+Slack Channels
+`#design-wood-duck`
+`#front-end`
+ 
  
