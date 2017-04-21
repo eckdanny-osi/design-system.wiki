@@ -22,5 +22,5 @@ Industry Examples
 * [Pivotal UI](http://styleguide.cfapps.io/)
 
 Philosophy and Practice
-[Atomic Design](http://atomicdesign.bradfrost.com/)
+* [Atomic Design](http://atomicdesign.bradfrost.com/)
  
