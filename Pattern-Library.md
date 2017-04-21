@@ -21,4 +21,6 @@ Industry Examples
 * [Appnexus](http://appnexus.github.io/lucid/#/)
 * [Pivotal UI](http://styleguide.cfapps.io/)
 
+Philosophy and Practice
+[Atomic Design] (http://atomicdesign.bradfrost.com/)
  
