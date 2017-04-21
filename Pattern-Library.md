@@ -9,7 +9,7 @@ Wood duck is our initiative to design and govern a *project wide component-based
 
 3. We are building it to meet AA compliant accessibility standards. 
 
-Stay tuned for more info as we develop this
+4. Stay tuned for more info as we develop this!
 
 ## Reference/Inspiration:
 Government
