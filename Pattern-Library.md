@@ -44,6 +44,24 @@ The assumption is most components will be part of the master pattern library. As
 For key global structures, designers can pair across services to explore solutions more thoroughly.
 
 
+*Design Review/Working Session:*
+Wednesdays, weekly 11-12.
+Typical topics include:
+* Pattern library components in design development and review (new and ones needing updating)
+* Shared features across services: needs and constraints. (For example: Search, application messaging and field validations, Global navigation, etc)
+
+## Updating the pattern library repo
+* Design Director approves design
+* [frequency and versioning]
+* Changes documented in the wiki
+    * Component name
+    * Use cases/when best to use
+    * When not to use
+
+## Updating application with pattern library updates
+* [TBD]
+
+
 ## Reference/Inspiration:
 Government
 * [US Web Design Standards](https://standards.usa.gov/)
