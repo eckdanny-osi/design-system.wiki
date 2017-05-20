@@ -1,15 +1,48 @@
-(Codenamed "Wood Duck")
+(Codenamed "Wood duck")
 
-Wood duck is our initiative to design and govern a *project wide component-based pattern library* used by the different feature focused teams (Intake, CALS, Case Management, etc). It will be an excellent open source pattern library serving enterprise-grade government user needs.
+Wood duck is our *project wide component-based pattern library* used by the different service teams (Intake, CALS, Case Management, etc). Current version (draft in the process of revision and being moved to it's own repo)
+[http://accelerator.mycasebook.org/](http://accelerator.mycasebook.org/)
 
-## Current Status: 
-1. Pattern library waiting to to moved from Intake domain to it's own repo so other teams can contribute and use it.
+## Why a pattern library?
+* It provides a consistent user interface for users across services
+* Maintains design clarity and quality by undergoing review to be added to the library
+* It makes design prototyping and development more efficient and timely. Designers need not provide “pixel perfect specs” but instead draw from known components or better understand when to suggest a new one. Developers do not need to guess specifications but be pointed to the components to pull from the library.  
 
-2. Basic component design now being developed and refined after early focus on feature functionality. We are now deciding color palette, grid, white space, form fields, buttons, validations, your basic pattern library needs. We are also developing specific components for the type of actions caseworkers and other state and county workers need, for instance, how do you articulate the relationships between different people as part of a case? 
+## Using the pattern library
+Developers: if not in the master pattern library or the specific service library, then design should rejected.
+Designers: use patterns for wireframes, prototypes etc. [Coming Soon: patterns to use in Illustrator, Sketch, etc]
 
-3. We are building it to meet AA compliant accessibility standards. 
+## Designing components
 
-4. Stay tuned for more info as we develop this!
+1. Use industry best practice standards as much as possible. Design unique patterns unique only if necessary to meet unique user needs. Consider what to spend design/engineering time on.
+
+2. When creating new patterns, consider other services that will also have identical or similar user needs. Use the weekly design review to have these conversations and make these decisions.
+
+3. Make sure components are AA accessibility compliant.  [MORE ON THIS SHORTLY about how we test]
+
+4. Be prepared to document new or udpated components in the pattern library wiki
+
+
+## Governance (or how components are added to the library)
+When a need emerges for a new component or improved component, the designer proposes it to the cross-service design team and Design Director during the weekly design review. 
+
+Design Director, with team input, classify it as:
+*Global Structure or Feature/Utility:* 
+Product Owners across services should be co-driving this and also coordinating technical needs of the feature. Prioritization decided between POs and Design Director.
+
+An example of a global structure would be Main Navigation. Examples of a global Feature/Utility would be Search, Uploading photos or files, Account Settings
+ 
+*Pattern Library component:* 
+Design team and design director work to add or edit a component in a simple, efficient timely manner. 
+
+As needed, get user validation through a weekly Core Constituent design review sessions that all service teams have. 
+
+(Product Owners are aware as it’s an element emergent in the backlog they have prioritized and a user story exists in one of the services backlogs.)
+
+The assumption is most components will be part of the master pattern library. As work evolves we might decide to have service-specific libraries for service-specific features. This keeps the main pattern library from being too large and reduce performance concerns.
+
+For key global structures, designers can pair across services to explore solutions more thoroughly.
+
 
 ## Reference/Inspiration:
 Government
