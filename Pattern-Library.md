@@ -1,7 +1,7 @@
 (Codenamed "Wood duck")
 
-Wood duck is the project-wide user experience/user interface pattern library. Current version (draft in the process of revision and being moved to it's own repo)
-[http://accelerator.mycasebook.org/](http://accelerator.mycasebook.org/)
+Wood duck is the project-wide user experience/user interface pattern library. 
+Current version [http://accelerator.mycasebook.org/](http://accelerator.mycasebook.org/)(in the process of design revision and repo location)
 
 ## Why a pattern library?
 * Provides a consistent user experience across services
