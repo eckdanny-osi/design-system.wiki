@@ -8,6 +8,9 @@
 
 * [Pattern Library](https://github.com/ca-cwds/research-design/wiki/pattern-library)
 * Content Guide
+* Conducting Research
+* Doing Design
+* From Research to Product Planning
 
 ## CWDS Experience Design Team
 
