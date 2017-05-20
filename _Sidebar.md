@@ -8,8 +8,10 @@
 
 * [Pattern Library](https://github.com/ca-cwds/research-design/wiki/pattern-library)
 * Content Guide
-* Conducting Research
+* Conducting Discovery Research
 * Doing Design
+* Usability Testing
+* Working with Core Constituents
 * From Research to Product Planning
 
 ## CWDS Experience Design Team
