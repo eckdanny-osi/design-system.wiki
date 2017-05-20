@@ -2,7 +2,10 @@
 
 * [Vision](https://github.com/ca-cwds/research-design/wiki)
 * [Experience Values](https://github.com/ca-cwds/research-design/wiki/Experience-Values)
-* Who are the "Users?"
+
+
+## Guides and Playbooks
+
 * [Pattern Library](https://github.com/ca-cwds/research-design/wiki/pattern-library)
 * Content Guide
 
