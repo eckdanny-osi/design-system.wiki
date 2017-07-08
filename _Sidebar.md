@@ -7,7 +7,7 @@
 ## Guides and Playbooks
 
 * [Pattern Library](https://github.com/ca-cwds/research-design/wiki/pattern-library)
-* Accessible Design
+* [Accessible Design](https://github.com/ca-cwds/research-design/wiki/Accessible-Design)
 * Content Guide
 * Conducting Discovery Research
 * Doing Design
