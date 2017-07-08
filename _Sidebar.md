@@ -2,7 +2,7 @@
 
 * [Vision](https://github.com/ca-cwds/research-design/wiki)
 * [Experience Values](https://github.com/ca-cwds/research-design/wiki/Experience-Values)
-* Technical Design Brief
+* [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
 
 
 ## Guides and Playbooks
