@@ -1,7 +1,7 @@
 **[DRAFT July 7, 2017]**
 
-## About our users' environments
-CWDS state and county workers use equipment and have access to browsers determined either by their specific county IT department or by the state.
+## Our users' environments
+CWDS state and county workers use equipment and have access to browsers determined either by their specific county IT department or by the state. They work from offices and also in the field visiting homes, working from their car, from a hospital or courthouse.
 
 ## Browser Support
 CWDS design will support recent versions of modern browsers (Chrome, Firefox, Safari, Internet Explorer 11+, and Microsoft Edge).
