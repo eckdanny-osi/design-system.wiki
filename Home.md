@@ -24,4 +24,4 @@ CWS-NS will be one of the best child welfare decision-making tools in the nation
 We believe that government can build excellent user-centered digital services.
 
 
-_(Note. We are in the process of naming this system, currently called “NS” for “New System” or “Name Soon.”)_
+
