@@ -23,7 +23,7 @@
 * [Perception](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#perceive)
 * [How we work](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#how-we-work)
 * [How to work with us](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#how-to-work-with-us)
-* Rituals/Meetings
+* [Rituals/Meetings](https://github.com/ca-cwds/research-design/wiki/Rituals-meetings)
 * Tools
 * Team organization
 * A little bit about us
