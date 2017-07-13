@@ -11,7 +11,7 @@
 * [Pattern Library](https://github.com/ca-cwds/research-design/wiki/pattern-library)
 * [Accessible Design](https://github.com/ca-cwds/research-design/wiki/Accessible-Design)
 * Content Guide
-* Conducting Discovery Research
+* [Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
 * Doing Design
 * Usability Testing
 * Working with Core Constituents
