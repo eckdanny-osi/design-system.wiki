@@ -29,7 +29,7 @@ Child welfare is a policy and practice standards based profession. It has evolve
 
 
 ### 4. Synthesize research to discover insights 
-* Allow time to synthesize research while the information is still fresh in your mind.
+* Allow time to synthesize research while the information is still fresh in your mind. Give your team focused 1-3 days for synthesis and a day to capture and articulate insights. 
 * Decide the organizing structure to synthesize the research. It should map to your goals. Do you need to understand user needs, pain points, strengths and attitudes? What users do, think, say and feel? What surprised you? What validated your assumptions? What visualizations help create a shared vision of what you learned? User journey map? Service blueprint?
 * Group all the observations according to the organizing structures you decided. 
 * What insights or recommendations come from this?
