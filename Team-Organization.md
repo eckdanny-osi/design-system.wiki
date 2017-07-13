@@ -7,11 +7,11 @@ CWDS research and designers are organized by Service. Designers work directly wi
 Director of Research and UX
 * Jesse Taggert (CWDS)
 
-Intake
+Intake Research and Design
 * Name (vendor)
 
-CALS
+CALS Research and Design
 
-Case Management
+Case Management Research and Design
 
 
