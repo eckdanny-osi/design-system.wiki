@@ -25,7 +25,7 @@
 * [How we work](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#how-we-work)
 * [How to work with us](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#how-to-work-with-us)
 * [Rituals/Meetings](https://github.com/ca-cwds/research-design/wiki/Rituals-meetings)
-* Tools
+* [Tools](https://github.com/ca-cwds/research-design/wiki/Tools)
 * Team organization
 * A little bit about us
 
