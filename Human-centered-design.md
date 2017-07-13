@@ -11,7 +11,7 @@ By directly observing human experience and understanding peoples goals, needs, p
 4. Regularly validate your design with real users.
 
 ## Additional resources
-[Gov.uk Service Manual] (https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs)
+[Gov.uk Service Manual](https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs)
 
 
 
