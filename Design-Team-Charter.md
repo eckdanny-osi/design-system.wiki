@@ -84,21 +84,21 @@ We help our product teams understand we are building a design system that will s
 
 ## [How to work with us](#how-to-work-with-us)
 
-**Come to us with problems to solve, not solutions to implement.** We are the stewards of user needs and approach our work as part of holistic design systems. Frame your problem as a user need OR ask us to discover the user need related to that problem. 
+1. **Come to us with problems to solve, not solutions to implement.** We are the stewards of user needs and approach our work as part of holistic design systems. Frame your problem as a user need OR ask us to discover the user need related to that problem. 
 
-Ask us what **process** we will use to address a problem. Ask us how you can support that.
+2. Ask us what **process** we will use to address a problem. Ask us how you can support that.
 
-**Give us the time and space to ask questions and explore solutions.** Ask us how much time and space we need.
+3. **Give us the time and space to ask questions and explore solutions.** Ask us how much time and space we need.
 
-**Plan ahead.** Remember that most research and design happens at least a sprint or two ahead of development work.
+4. **Plan ahead.** Remember that most research and design happens at least a sprint or two ahead of development work.
 
-**Understand that design is iterative.** The first thing you see is not always the final solution. With time to think strategically, we can design early stage solutions that we can all build on.
+5. **Understand that design is iterative.** The first thing you see is not always the final solution. With time to think strategically, we can design early stage solutions that we can all build on.
 
-Remember **usability testing and feedback sessions** means further design improvements might need to be planned for. 
+6. Remember **usability testing and feedback sessions** means further design improvements might need to be planned for. 
 
-**Participate in design reviews.** Ask us "what user need are you addressing with that" and not "I don't like it" Although we need to use systems thinking to build software, we need to map our priorities to user needs. Ask us our research and design process we used to come up with a proposed solution. Be aware if a design review is about exploring possibilities or refining a direction. Ask us what sort of user validation we need to move forward with a design decision. 
+7. **Participate in design reviews.** Ask us "what user need are you addressing with that" and not "I don't like it" Although we need to use systems thinking to build software, we need to map our priorities to user needs. Ask us our research and design process we used to come up with a proposed solution. Be aware if a design review is about exploring possibilities or refining a direction. Ask us what sort of user validation we need to move forward with a design decision. 
 
-**Embrace our colocated, agile, cross functional teams.** Excessive redlining and documentation are not needed when we sit next to our developers. When the time comes, let us pair with developers to build easy to implement design systems.
+8. **Embrace our colocated, agile, cross functional teams.** Excessive redlining and documentation are not needed when we sit next to our developers. When the time comes, let us pair with developers to build easy to implement design systems.
 
 
 
