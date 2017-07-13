@@ -1,4 +1,4 @@
-# Meetings
+## Meetings
 We currently have two recurring meetings on our calendars:
 * Every Wednesday: Wood Duck Design Review includes Product Owners and Dev leads: 11am-12 in “Tan”
 * Mid-Sprint Thursday: Designer Huddle on practices/process, team, etc.: 1-2pm in “Thrun”
