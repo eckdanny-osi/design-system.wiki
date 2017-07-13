@@ -3,7 +3,7 @@
 * [Vision](https://github.com/ca-cwds/research-design/wiki)
 * [Experience Values](https://github.com/ca-cwds/research-design/wiki/Experience-Values)
 * [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
-* Universal human-centered design values
+* [Human-centered design values](https://github.com/ca-cwds/research-design/wiki/Human-centered-design)
 
 
 ## Guides and Playbooks
