@@ -7,8 +7,8 @@
 
 # Wireframing
 Currently each service team is using the tools that work best for them. 
-Intake: Sketch, and Balsamiq
-CALS: Axure
+* Intake: Sketch, and Balsamiq
+* CALS: Axure
 
 # Design
 Adobe Illustrator for mocks and html, css mockups
