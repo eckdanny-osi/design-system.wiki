@@ -8,7 +8,7 @@ Director of Research and UX
 Jesse Taggert (CWDS)
 
 Intake
-Name (vendor)
+*Name (vendor)
 
 CALS
 
