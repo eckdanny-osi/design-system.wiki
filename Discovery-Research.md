@@ -5,8 +5,6 @@ status: DRAFT
 ## Objective of discovery
 Discovery ensures you understand and define the right things to design. Too often scope is based on assumptions or does not include enough real world insights to solve the right problems. 
 
-## How to know it's working? Indicators and Expectations
-
 ## How to do it
 ### 1. Learn the overall domain. Do your supporting research.
 Child welfare is a policy and practice standards based profession. It has evolved over time to ensure thorough and unbiased care of at risk children. 
