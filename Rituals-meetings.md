@@ -7,3 +7,28 @@ We are working toward having dedicated time carved out for cross-team UX Design 
 * Intake – UX Design Review/Work Sessions every Tue & Thur 2-4pm “Intake UX Area”
 * CALS – Bi-Weekly Design review session every other Thursday 2-3pm “Takeuchi”
 * Case Management  - TBD
+
+## Communication 
+Slack channels related to overall research and design  
+
+[#design-ux-research](https://ccwds.slack.com/messages/C2K8XTXDJ/)  
+[#design-wood-duck](https://ccwds.slack.com/messages/C34SC4BMF/)  
+[#content-writing](https://ccwds.slack.com/messages/C5U6KFX9U/)  
+
+And for design by digital service  
+[#ds-cals-design](https://ccwds.slack.com/messages/C3V3VB3RR/)  
+[#ds-case-mgmt-design](https://ccwds.slack.com/messages/C68PUCHM5/)  
+[#ds-intake-design](https://ccwds.slack.com/messages/C3V3VGSLB/)  
+
+Channels related to digital services  
+[#ds_cals](https://ccwds.slack.com/messages/C0GG20BF0/)  
+[#ds_case_mgmt](https://ccwds.slack.com/messages/C0GFW7MDJ/)  
+[#ds_intake](https://ccwds.slack.com/messages/C0GG20AF8/)  
+[#front-end](https://ccwds.slack.com/messages/C53N9NC4W/)  
+[#product](https://ccwds.slack.com/messages/C4LU1E4NS/)  
+[#ps-implementation](https://ccwds.slack.com/messages/C1BDK4Y6N/)  
+
+Other channels of interest  
+#fruits (**Fast Response Unit IT Support**) for when technical or physical IT problems  
+#ps-fabs (FABS helps with non-IT **Facilities And Business Services**)  
+
