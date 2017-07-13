@@ -8,7 +8,7 @@ Discovery ensures you understand and define the right things to design. Too ofte
 ## How to know it's working? Indicators and Expectations
 
 ## How to do it
-### 1.Learn the overall domain. Do your supporting research.
+### 1. Learn the overall domain. Do your supporting research.
 Child welfare is a policy and practice standards based profession. It has evolved over time to ensure thorough and unbiased care of at risk children. 
 * How does policy shape the area you are researching? What are the clear policy standards? What is the history? What is coming in the future? How does policy respond to learnings?
 * What are expected practice guidelines? 
@@ -30,7 +30,7 @@ Child welfare is a policy and practice standards based profession. It has evolve
 * Follow research best practices: Do not ask leading questions. Ask "why" to get to deeper understanding. Take notes that capture what your observe, not your interpretation. Capture direct quotes as much as possible.
 
 
-### 4.**Synthesize research to discover insights** 
+### 4. Synthesize research to discover insights 
 * Allow time to synthesize research while the information is still fresh in your mind.
 * Decide the organizing structure to synthesize the research. It should map to your goals. Do you need to understand user needs, pain points, strengths and attitudes? What users do, think, say and feel? What surprised you? What validated your assumptions? What visualizations help create a shared vision of what you learned? User journey map? Service blueprint?
 * Group all the observations according to the organizing structures you decided. 
@@ -50,5 +50,5 @@ Make sure your whole team understands your user goals and needs. Make sure produ
 
 
 ## Further Resources
-[Gov.uk Service Manual: Discovery](https://www.gov.uk/service-manual/user-research/user-research-in-discovery)
-[18F Method Cards](https://methods.18f.gov/)
+* [Gov.uk Service Manual: Discovery](https://www.gov.uk/service-manual/user-research/user-research-in-discovery)
+* [18F Method Cards](https://methods.18f.gov/)
