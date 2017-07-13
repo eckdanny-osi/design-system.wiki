@@ -46,6 +46,8 @@ Post user journey maps and blueprints in your workspace so your team has common 
 ### 6. Use these insights and understanding to inform product strategy and design. 
 Make sure your whole team understands your user goals and needs. Make sure product roadmaps map to user work flows and needs. 
 
+## Internal
+Research Plan and Results templates (One Drive)
 
 ## Further Resources
 * [Gov.uk Service Manual: Discovery](https://www.gov.uk/service-manual/user-research/user-research-in-discovery)
