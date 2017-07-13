@@ -14,5 +14,4 @@ CALS
 
 Case Management
 
-# About us
 
