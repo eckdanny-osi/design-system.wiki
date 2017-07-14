@@ -10,22 +10,25 @@ CWDS research and designers are organized by Service. Designers work directly wi
 
 **Intake Research and Design**
 
-|Daniel Scribner (Case Commons)|
+|Case Commons|
 |---|
+|Daniel Scribner, Lead|
 |Pierre Klein|
 |Diana Persell|
 |Kristina Finlayson|
 
 **CALS Research and Design**
 
-|Liz Lin (Cambria Solutions)|
+|Cambria Solutions|
 |---|
+|Liz Lin, Lead|
 |Jasninder Singh|
 |Robert Chilton|
 
 **Case Management Research and Design**
 
-|Geoff Heath (Cambria Solutions) | Julia Schaumburg (Accenture)|
+|Cambria Solutions | Accenture|
 |---|---|
+|Geoff Heath, Lead | Julia Schaumburg, Lead|
 |Antoinette Houston | Alyssa Burke|
 |Lori Stevenson | Maria Kuznetsova|
