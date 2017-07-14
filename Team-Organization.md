@@ -7,22 +7,25 @@ CWDS research and designers are organized by Service. Designers work directly wi
 **Director of Research and UX**
 * Jesse Taggert (CWDS)
 
+
 **Intake Research and Design**
-* Daniel Scribner (Case Commons)
-* Pierre Klein
-* Diana Persell
-* Kristina Finlayson
+
+|Daniel Scribner (Case Commons)|
+|---|
+|Pierre Klein|
+|Diana Persell|
+|Kristina Finlayson|
 
 **CALS Research and Design**
-* Liz Lin (Cambria Solutions)
-* Jasninder Singh
-* Robert Chilton
+
+|Liz Lin (Cambria Solutions)|
+|---|
+|Jasninder Singh|
+|Robert Chilton|
 
 **Case Management Research and Design**
-* Geoff Heath (Cambria Solutions)
-* Julia Schaumburg (Accenture)
-* Alyssa Burke
-* Antoinette Houston
-* Maria Kuznetsova
-* Lori Stevenson
 
+|Geoff Heath (Cambria Solutions) | Julia Schaumburg (Accenture)|
+|---|---|
+|Antoinette Houston | Alyssa Burke|
+|Lori Stevenson | Maria Kuznetsova|
