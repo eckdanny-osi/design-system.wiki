@@ -4,31 +4,31 @@ status: DRAFT
 
 CWDS research and designers are organized by Service. Designers work directly with their Product Owners and developers, but gather as a design discipline to collaborate on shared functionality, design review, and to improve practices.  
 
-**Director of Research and UX**
+### Director of Research and UX
 * Jesse Taggert (CWDS)
 
 
-**Intake Research and Design**
+### Intake Research and Design
 
-|Case Commons|
+|*Case Commons*|
 |---|
 |Daniel Scribner, Lead|
 |Pierre Klein|
 |Diana Persell|
 |Kristina Finlayson|
 
-**CALS Research and Design**
+### CALS Research and Design
 
-|Cambria Solutions|
+|*Cambria Solutions*|
 |---|
-|Liz Lin, Lead|
+|Liz Lin, Lead Designer|
 |Jasninder Singh|
 |Robert Chilton|
 
-**Case Management Research and Design**
+### Case Management Research and Design
 
-|Cambria Solutions | Accenture|
+| *Accenture* | *Cambria Solutions* |
 |---|---|
-|Geoff Heath, Lead | Julia Schaumburg, Lead|
-|Antoinette Houston | Alyssa Burke|
-|Lori Stevenson | Maria Kuznetsova|
+|Julia Schaumburg, Lead Designer | Geoff Heath, Lead Designer |
+|Alyssa Burke | Antoinette Houston |
+|Maria Kuznetsova | Lori Stevenson |
