@@ -1,5 +1,5 @@
 1. Clone repo using this command: `git clone https://github.com/ca-cwds/research-design.git`
-2. npm install -g gulp-cli
+2. `npm install -g gulp-cli`
 3. `npm install`
 4. `gem install bundler`
 5. `bundle install`
