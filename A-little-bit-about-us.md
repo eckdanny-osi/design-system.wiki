@@ -17,7 +17,7 @@
   </tr>
   <tr>
     <td scope="row">Jasninder Jeet Singh</td> 
-    <td><a href="http:www.jasninder.com">Jasninder</a></td>
+    <td><a href="http://jasninder.com">Jasninder</a></td>
     <td><a href="https://www.linkedin.com/in/jasjsingh/">Jas Singh</a></</td>
     <td>As expected, I am working with the best in the business to create an application that can potentially save a child’s life. Not only there’s value in the project at a personal level, but a lot more to learn and share at a professional level.</td>
     <td>Church & Family takes up most of my weekend and free time and I Thank Jesus for the same. Other than that, I co-direct social cause plays sometimes. Like long drives and do creative photography. I am a big movie buff, doubt if I have missed any good movies worth watching that were ever released =) I LOVE PS4 Gaming and working on my own app ideas / creative and digital arts projects whenever I get time to do so…</td>
