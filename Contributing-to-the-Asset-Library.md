@@ -11,6 +11,7 @@
 10. If you are creating or deleting a file type: `add -A`
 11. `git commit -am ‘description’`
 12. To preview your changes and compile your build run: `gulp`. 
+13. For new patterns, make sure to write appropriate documentation 
 13. Once all your changes have been made, push your changes to the remote server using this command:
 `git push origin branchname`
 14. Navigate to https://github.com/ca-cwds/research-design
