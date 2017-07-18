@@ -7,11 +7,11 @@
 6. `gulp`
 7. Create new branch following this naming convention “team_storyid_description” (ex: in_82198491_update_button_description) using this command:
 8. `git checkout -b branchname`
-9. Make you changes and commit them using this command: (Each modification should be sliced by action)
+9. Make you changes and commit them using this command: (Each should have its own commit)
     - If you are creating or deleting a file type: `add -A`
-11. `git commit -am ‘description’`
-12. To preview your changes and compile your build run: `gulp`. 
-13. For new patterns, make sure to write appropriate documentation and add it to the CSS following [this](#template) template.
+    - `git commit -am ‘description’`
+10. To preview your changes and compile your build run: `gulp`. 
+13. If you created a new patterns, make sure to write appropriate documentation and add it to the CSS following [this](#template) template. It will automatically be added to the library after running `gulp`. 
 13. Once all your changes have been made, push your changes to the remote server using this command:
 `git push origin branchname`
 14. Navigate to https://github.com/ca-cwds/research-design
