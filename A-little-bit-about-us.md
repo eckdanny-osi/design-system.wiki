@@ -34,9 +34,9 @@
     <td><a href="https://books.google.com/books/about/100_Things_Every_Designer_Needs_to_Know.html?id=yODWdMUhkFwC"> 100 Things Every Designer Needs to Know About People</a></td>
     <td><a href="https://www.pinterest.com/">Pinterest</td>
     <td>My wife is a social worker and will start working at CPS next year so I am excited to be designing a product she will use in the future.</td>
-    <td>"Fix up our new home<br>
+    <td>Fix up our new home<br>
 Take Spanish classes<br>
-Walk to coffee shops and dog parks "</td>
+Walk to coffee shops and dog parks </td>
   </tr>
    <tr>
     <td scope="row">Liz Lin</td> 
