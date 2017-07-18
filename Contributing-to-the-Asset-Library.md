@@ -15,10 +15,10 @@
 `git push origin branchname`
 14. Navigate to https://github.com/ca-cwds/research-design
 Select your branch in the branch dropdown on the right.
-Click “New pull request” button.
-Make sure to add a comment explaining a description of your work.
-Push “Create pull request” button.
-Wait for pull request to be reviewed and merged!
+15. Click “New pull request” button.
+16. Make sure to add a comment explaining a description of your work.
+17. Push “Create pull request” button.
+18. Wait for pull request to be reviewed and merged!
 
 
 
