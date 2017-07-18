@@ -1,7 +1,7 @@
 # How to contribute
-- Clone repo using this command:  > git clone https://github.com/ca-cwds/research-design.git
-npm install -g gulp-cli
-npm install
+1. Clone repo using this command:  > git clone https://github.com/ca-cwds/research-design.git
+2. npm install -g gulp-cli
+3. `npm install`
 gem install bundler
 bundle install
 gulp
