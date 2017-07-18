@@ -13,13 +13,10 @@
 10. To preview your changes and compile your build run: `gulp`. 
 13. If you created a new patterns, make sure to write appropriate documentation and add it to the CSS following [this](#template) template. It will automatically be added to the library after running `gulp`. 
 13. Once all your changes have been made, push your changes to the remote server using this command:
-`git push origin branchname`
-14. Navigate to https://github.com/ca-cwds/research-design
+`git push origin branchname`.
+14. Navigate to [https://github.com/ca-cwds/research-design](https://github.com/ca-cwds/research-design).
 Select your branch in the branch dropdown on the right.
 15. Click “New pull request” button.
 16. Make sure to add a comment explaining a description of your work.
 17. Push “Create pull request” button.
-18. Wait for pull request to be reviewed and merged!
-
-
-
+18. Wait for pull request to be reviewed and merged.
