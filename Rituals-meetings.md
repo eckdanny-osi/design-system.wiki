@@ -8,6 +8,9 @@ We are working toward having dedicated time carved out for cross-team UX Design 
 * CALS – Bi-Weekly Design review session every other Thursday 2-3pm “Takeuchi”
 * Case Management  - TBD
 
+## Maps
+[3rd floor conference Rooms](https://osicagov.sharepoint.com/sites/projects/CWS-NS/NewFacilities/_layouts/15/DocIdRedir.aspx?ID=PROJ-366011542-34)
+
 ## Communication 
 Slack channels related to overall research and design  
 
