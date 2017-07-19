@@ -10,7 +10,7 @@
 
 * [Pattern Library](https://github.com/ca-cwds/research-design/wiki/pattern-library)
 * [Accessible Design](https://github.com/ca-cwds/research-design/wiki/Accessible-Design)
-* Content Strategy
+* [Content Strategy](https://github.com/ca-cwds/research-design/wiki/content-strategy)
 * [Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
 * [Contributing to the Asset Library](https://github.com/ca-cwds/research-design/wiki/Contributing-to-the-Asset-Library)
 * Doing Design
