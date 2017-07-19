@@ -10,7 +10,7 @@
   </thead>
   <tr>
     <td scope="row">Diana Persell</td> 
-    <td><a href="https://www.linkedin.com/in/dpersell/">Diana Persell(linkedin)</a></td>
+    <td><a href="https://www.linkedin.com/in/dpersell/">Diana Persell - linkedin</a></td>
     <td></td>
     <td>I am proud to be a part of the team designing a system that has direct impact on the safety of children, as well as revolutionizing how systems are developed in state government.</td>
     <td>Equine-assisted therapy</td>
@@ -18,13 +18,13 @@
   <tr>
     <td scope="row">Jasninder Jeet Singh</td> 
     <td><a href="http://jasninder.com">Jasninder</a></td>
-    <td><a href="https://www.linkedin.com/in/jasjsingh/">Jas Singh(linkedin)</a></</td>
+    <td><a href="https://www.linkedin.com/in/jasjsingh/">Jas Singh - linkedin</a></</td>
     <td>As expected, I am working with the best in the business to create an application that can potentially save a child’s life. Not only there’s value in the project at a personal level, but a lot more to learn and share at a professional level.</td>
     <td>Church & Family takes up most of my weekend and free time and I Thank Jesus for the same. Other than that, I co-direct social cause plays sometimes. Like long drives and do creative photography. I am a big movie buff, doubt if I have missed any good movies worth watching that were ever released =) I LOVE PS4 Gaming and working on my own app ideas / creative and digital arts projects whenever I get time to do so…</td>
   </tr>
   <tr>
     <td scope="row">Daniel Scribner</td> 
-    <td><a href="https://www.linkedin.com/in/editscribner/">Daniel Scribner(linkedin)</a></td>
+    <td><a href="https://www.linkedin.com/in/editscribner/">Daniel Scribner - linkedin</a></td>
     <td></td>
     <td>It's great to be working with a gov't organization that not only is passionate about its mission of improving children's safety and well-being, but is so actively engaged in the process of building the solution that will support that mission.</td>
     <td>I'm also a writer and freelance editor. I've got a graphic novel coming out in July '17!</td>
