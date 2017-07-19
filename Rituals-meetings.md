@@ -9,7 +9,7 @@ We are working toward having dedicated time carved out for cross-team UX Design 
 * Case Management  - TBD
 
 ## Maps
-[3rd floor conference Rooms](https://osicagov.sharepoint.com/sites/projects/CWS-NS/NewFacilities/_layouts/15/DocIdRedir.aspx?ID=PROJ-366011542-34)
+[3rd floor conference Rooms](https://osicagov.sharepoint.com/sites/projects/CWS-NS/NewFacilities/_layouts/15/Lightbox.aspx?url=https%3A%2F%2Fosicagov.sharepoint.com%2Fsites%2Fprojects%2FCWS-NS%2FNewFacilities%2FPublicDocuments%2F3rd%20floor%20GWO%20v19.png)
 
 ## Communication 
 Slack channels related to overall research and design  
