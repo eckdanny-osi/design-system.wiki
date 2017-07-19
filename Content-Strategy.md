@@ -18,6 +18,7 @@ In a branding survey, users were asked to describe their ideal system and how it
 1. Ease of use (20) – ex. intuitive, easy, simple, user-friendly
 1. Competence (19) – ex. competent, done
 1. Comfort (12) – ex. destress, friends, family, comfortable
+
 Certain outlier phrases provide some interesting fodder for the specific persona, though:
 * Lead me
 * Proficient
