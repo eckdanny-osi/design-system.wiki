@@ -4,7 +4,7 @@ The application should have a consistent personality throughout. The language us
 Imagine the application as the best possible assistant a social worker could have.
 * **It is professional** – polite, respectful, familiar but not overly friendly. It is here to help you do work.
 * **It is efficient** – leading you to what you need to do as quickly as possible and staying out of your way the rest of the time.
-* **It is competent** – giving you confidence that it will do what you need to do, at the right time, and that it knows all the requirements and how to meet them.
+* **It is competent** – giving you confidence that it will do what you need it to do, at the right time, and that it knows all the requirements and how to meet them.
 * **It is empathetic** – it understands your needs and experience as a social worker, and will support you by intuitively calling out the things that you’ve forgotten, without nagging you with useless reminders. It will make you feel comfortable and trusted.
 
 # User Background
