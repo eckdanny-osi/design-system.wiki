@@ -28,7 +28,7 @@ Channels related to digital services
 [#ds_case_mgmt](https://ccwds.slack.com/messages/C0GFW7MDJ/)  
 [#ds_intake](https://ccwds.slack.com/messages/C0GG20AF8/)  
 [#front-end](https://ccwds.slack.com/messages/C53N9NC4W/)  
-[#product](https://ccwds.slack.com/messages/C4LU1E4NS/) 
+[#product](https://ccwds.slack.com/messages/C4LU1E4NS/)  
 [#intakeproduct](https://ccwds.slack.com/messages/C4M9AQGGY/)   
 [#ps-implementation](https://ccwds.slack.com/messages/C1BDK4Y6N/)  
 [#intake-api](https://ccwds.slack.com/messages/C2KB89WHW/)  
