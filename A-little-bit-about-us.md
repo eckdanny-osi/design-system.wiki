@@ -45,7 +45,7 @@ Walk to coffee shops and dog parks </td>
     <td> # a lot of human contact<br>
 # the focus on the user<br>
 # clients are cool<br>
-# I get to server my users, the child welfare workers. They have my respect.<br>
+# I get to serve my users, the child welfare workers. They have my respect.<br>
 # I can have an impact on the lives of the kids in need</td>
     <td> I wish I'd be doing bookbinding and bookmaking, painting, ceramics, camping, kayaking, and hiking with my kids.<br>
 What I'm actually doing:<br>
