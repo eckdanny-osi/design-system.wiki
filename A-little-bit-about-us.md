@@ -1,3 +1,5 @@
+### Here is some information about the researchers / designers on this project:
+
 <table>
   <thead> 
     <tr> 
