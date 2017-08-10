@@ -69,6 +69,7 @@ Government
 * [GDS/gov.uk](https://www.gov.uk/service-manual/design)
 
 Industry Examples
+* [Github repository of excellent design systems](https://github.com/alexpate/awesome-design-systems)
 * [Mailchimp](https://ux.mailchimp.com/patterns)
 * [Appnexus](http://appnexus.github.io/lucid/#/)
 * [Pivotal UI](http://styleguide.cfapps.io/)
