@@ -23,7 +23,7 @@ Status: DRAFT
 * **What I do outside of the project** - I wish I'd be doing bookbinding and bookmaking, painting, ceramics, camping, kayaking, and hiking with my kids.  **What I'm actually doing** \#chores #calling handyman, roofer, plumber, AC guys  \#soccer mom chores \#explaining to Mrs Zavada why the dog ate my son's homework \#RSVP kids' party and forget about it \#keeping kids out of my home office \#working on this project
 
 ## Jasninder Jeet Singh
-* **Best online links that represent me** - [Jasninder](www.jasninder.com) and 
+* **Best online links that represent me** - [Jasninder](http://jasninder.com) and 
 [Jas Singh - linkedin](https://www.linkedin.com/in/jasjsingh/)  
 * **Why I like being part of this project** - As expected, I am working with the best in the business to create an application that can potentially save a child’s life. Not only there’s value in the project at a personal level, but a lot more to learn and share at a professional level.  
 * **What I do outside of the project** - Church & Family takes up most of my weekend and free time and I Thank Jesus for the same. Other than that, I co-direct social cause plays sometimes. Like long drives and do creative photography. I am a big movie buff, doubt if I have missed any good movies worth watching that were ever released =) I LOVE PS4 Gaming and working on my own app ideas / creative and digital arts projects whenever I get time to do so...
