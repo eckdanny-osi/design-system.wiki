@@ -73,6 +73,7 @@ Industry Examples
 * [Mailchimp](https://ux.mailchimp.com/patterns)
 * [Appnexus](http://appnexus.github.io/lucid/#/)
 * [Pivotal UI](http://styleguide.cfapps.io/)
+* [Design System](https://design.cms.gov/)
 
 Philosophy and Practice
 * [Atomic Design](http://atomicdesign.bradfrost.com/)
