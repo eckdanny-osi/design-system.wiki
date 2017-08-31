@@ -8,6 +8,8 @@ View the latest version of [our design system](https://ca-cwds.github.io/researc
 * Think long term, not short term
 * Establish the culture of collaboration to uphold our shared
 identity
+* Be the single source of truth
+* Replace the Github Wiki for documenting our design system
 
 ## Anti-Goals
 * Silo team decisions in research, design, and development across teams and/or disciplines
