@@ -1,12 +1,22 @@
-## Contribution Process
+## Component Library Contribution Process
 
-- A component need or update is identified in a digital service team or in Wood Duck
+- A component need or update is identified in a digital service team or in [Wood Duck](https://github.com/ca-cwds/research-design/wiki/Wood-Duck)
 - Component story is added and prioritized in the Wood Duck Backlog
 - Digital service teams work with Product Owners to determine who will take component into a Sprint
 - Component is implemented and Pull Request is opened *(Github repository for React-based component library TBD)*
 - Peer review must take place with representation from all front-end digital service teams
-- Component is accepted, version of component library is incremented, and updates are documented in component library
+- Component is accepted, version of component library is incremented, and updates are documented in component library (uses, when not to use, accessibility considerations, component name token).
 - Latest version of component library is distributed via NPM
+
+## Designing components
+
+1. Use industry best practice standards as much as possible. Design unique patterns only if necessary to meet unaddressed user needs. Consider what to spend design/engineering time on.
+
+2. When creating new patterns, consider the other services that will also have identical or similar user needs. Use the weekly design review to have these conversations and make these decisions. Or talk to your colleagues in the office!
+
+3. Make sure components are designed to meet AA accessibility standards. [MORE ON THIS SHORTLY]
+
+4. Be prepared to document new or updated components in the pattern library wiki
 
 ##  Using Git
 
