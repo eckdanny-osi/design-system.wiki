@@ -1,7 +1,6 @@
 ## Overview
 
 * [Wood Duck](https://github.com/ca-cwds/research-design/wiki/wood-duck)
-* [Vision](https://github.com/ca-cwds/research-design/wiki)
 * [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
 * [Experience Values](https://github.com/ca-cwds/research-design/wiki/Experience-Values)
 * [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
