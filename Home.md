@@ -19,9 +19,8 @@ The design will encourage workers to identify and capture valuable information. 
 
 The design will keep simple things simple and make complex things understandable.
 
-CWS-NS will be one of the best child welfare decision-making tools in the nation. We will share the research insights that lead to our design decisions as well as resulting the principles, pattern libraries and solutions. We invite other states to use and build on our work.
+CWS-NS will be one of the best child welfare decision-making tools in the nation. We will share the research insights that lead to our design decisions as well as resulting the principles, design system, and solutions. We invite other states to use and build on our work.
 
 We believe that government can build excellent user-centered digital services.
-
 
 
