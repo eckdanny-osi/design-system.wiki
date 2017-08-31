@@ -8,3 +8,7 @@ The component library is part of our living style guide and is slated to include
 - Small
 - Simple
 - Tested 
+
+## Yet to be determined
+
+- Component Code Guidelines (Clarify what the above goals mean when articulated)
