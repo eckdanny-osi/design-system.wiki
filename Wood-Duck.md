@@ -31,6 +31,8 @@ design system
 
 2. Design Director, with team input, classify it as a Global structure, Feature/Utility or Pattern library component.
 
+3. Story added to the [DesignOps Backlog](https://www.pivotaltracker.com/n/projects/1963189)
+
 ### Global Structure or Feature/Utility
 Product Owners across services should be co-driving this and also coordinating technical needs of the feature. Prioritization decided between POs and Design Director.
 
@@ -42,7 +44,7 @@ An example of a global structure: Main Navigation. Examples of a global Feature/
 
 Design team and works to add or edit a component in a simple, efficient manner. 
 
-### Backlog Prioritization
+### DesignOps Backlog Prioritization
 
 1. Identified design system updates will be added to the DesignOps backlog
 2. DesignOps team to coordinate with Product Owners to designate priority and digital service team ownership
