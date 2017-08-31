@@ -40,7 +40,13 @@ Designers: use patterns for wireframes, prototypes etc. [Coming: patterns templa
 
 4. Be prepared to document new or updated components in the pattern library wiki
 
-5. TBD
+## Updating the Component Library repository
+1. Design Director approves design
+2. [frequency and versioning]
+3. Changes documented in the wiki
+    * Component name
+    * Use cases/when best to use
+    * When not to use
 
 ## Reference/Inspiration:
 Government
