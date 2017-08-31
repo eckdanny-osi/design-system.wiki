@@ -2,6 +2,7 @@
 
 * [Wood Duck](https://github.com/ca-cwds/research-design/wiki/wood-duck)
 * [Vision](https://github.com/ca-cwds/research-design/wiki)
+* [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
 * [Experience Values](https://github.com/ca-cwds/research-design/wiki/Experience-Values)
 * [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
 * [Human-centered design](https://github.com/ca-cwds/research-design/wiki/Human-centered-design)
@@ -19,9 +20,6 @@
 * Usability Testing
 * Working with Core Constituents
 * From Research to Product Planning
-
-## Contribution Guidelines
-* [Contributing to the Asset Library](https://github.com/ca-cwds/research-design/wiki/Contributing-to-the-Asset-Library)
 
 ## CWDS Experience Design Team
 
