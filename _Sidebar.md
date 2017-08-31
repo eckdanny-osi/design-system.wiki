@@ -14,6 +14,7 @@
 * [Accessible Design](https://github.com/ca-cwds/research-design/wiki/Accessible-Design)
 * [Content Strategy](https://github.com/ca-cwds/research-design/wiki/content-strategy)
 * [Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
+* [Technology Approach](https://github.com/ca-cwds/research-design/wiki/Technology-Approach)
 * Doing Design
 * Usability Testing
 * Working with Core Constituents
@@ -21,7 +22,6 @@
 
 ## Contribution Guidelines
 * [Contributing to the Asset Library](https://github.com/ca-cwds/research-design/wiki/Contributing-to-the-Asset-Library)
-* [Technology Approach](https://github.com/ca-cwds/research-design/wiki/Technology-Approach)
 
 ## CWDS Experience Design Team
 
