@@ -8,7 +8,7 @@
 
 ## Guides and Playbooks
 
-* [Pattern Library](https://github.com/ca-cwds/research-design/wiki/pattern-library)
+* [Component Library](https://github.com/ca-cwds/research-design/wiki/component-library)
 * [Accessible Design](https://github.com/ca-cwds/research-design/wiki/Accessible-Design)
 * [Content Strategy](https://github.com/ca-cwds/research-design/wiki/content-strategy)
 * [Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
