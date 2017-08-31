@@ -1,4 +1,4 @@
-## Component Library
+## Vision
 The living framework for our decisions and the way we communicate it to the entire organization. It provides us the ability to share and build upon our visual language, tone, components, and patterns.
 Current version [[https://ca-cwds.github.io/research-design/](https://ca-cwds.github.io/research-design/))(in the process of design revision and repo location)
 
