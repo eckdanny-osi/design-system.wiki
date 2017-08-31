@@ -14,7 +14,7 @@
 
 2. When creating new patterns, consider the other services that will also have identical or similar user needs. Use the weekly design review to have these conversations and make these decisions. Or talk to your colleagues in the office!
 
-3. Make sure components are designed to meet AA accessibility standards. [MORE ON THIS SHORTLY]
+3. Make sure components are designed to meet AA accessibility standards.
 
 4. Be prepared to document new or updated components in the pattern library wiki
 
