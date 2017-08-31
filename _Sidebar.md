@@ -7,7 +7,7 @@
 * [Human-centered design](https://github.com/ca-cwds/research-design/wiki/Human-centered-design)
 * [About Child Welfare](https://github.com/ca-cwds/research-design/wiki/About-Child-Welfare/)
 
-## Design System
+## DesignOps
 
 * [CWDS Design System](https://github.com/ca-cwds/research-design/wiki/CWDS-Design-System)
 * [Component Library](https://github.com/ca-cwds/research-design/wiki/component-library)
