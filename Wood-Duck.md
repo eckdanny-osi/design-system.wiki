@@ -1,6 +1,8 @@
 ## Vision
 A forum for the organization to track progress on goals, coordinate on team needs to create efficiency and consistency through our design system.
 
+Please visit [our backlog](https://www.pivotaltracker.com/n/projects/1963189) to see the latest progress.
+
 ## Goals
 * Efficiency
 * Consistency
@@ -29,19 +31,21 @@ design system
 
 2. Design Director, with team input, classify it as a Global structure, Feature/Utility or Pattern library component.
 
-**Global Structure or Feature/Utility:** 
+### Global Structure or Feature/Utility
 Product Owners across services should be co-driving this and also coordinating technical needs of the feature. Prioritization decided between POs and Design Director.
 
 For global structures, designers should pair across services to explore solutions more thoroughly.
 
 An example of a global structure: Main Navigation. Examples of a global Feature/Utility: Search, uploading photos or files, Account Settings
  
-**Component Library updates:**
+### Component Library updates
+
 Design team and works to add or edit a component in a simple, efficient manner. 
 
-5. As needed, get user validation through weekly Core Constituent design review sessions or usability testing. 
+### Backlog Prioritization
 
-6. The assumption is most updates will be part of the master design system. As work evolves we might decide to have service-specific libraries for service-specific features, to keep the system serving it's primary goals.
+1. Identified design system updates will be added to the DesignOps backlog
+2. DesignOps team to coordinate with Product Owners to designate priority and digital service team ownership
 
 
 ## Design Review / Working Session
