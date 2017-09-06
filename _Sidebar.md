@@ -1,4 +1,4 @@
-## Overview
+## CWDS Research and Design
 
 * [Wood Duck](https://github.com/ca-cwds/research-design/wiki/wood-duck)
 * [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
