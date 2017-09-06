@@ -1,4 +1,4 @@
-# CWS-NS DesignOps Vision
+# CWS-NS Design Vision
 
 ## Background
 
