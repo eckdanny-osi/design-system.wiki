@@ -1,15 +1,15 @@
 ## CWDS Research and Design
 
 * [Wood Duck](https://github.com/ca-cwds/research-design/wiki/wood-duck)
-* [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
 * [Experience Values](https://github.com/ca-cwds/research-design/wiki/Experience-Values)
-* [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
 * [Human-centered design](https://github.com/ca-cwds/research-design/wiki/Human-centered-design)
 * [About Child Welfare](https://github.com/ca-cwds/research-design/wiki/About-Child-Welfare/)
 
 ## DesignOps and Research Process
 
 * [CWDS Design System](https://github.com/ca-cwds/research-design/wiki/CWDS-Design-System)
+* [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
+* [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
 * [Component Library](https://github.com/ca-cwds/research-design/wiki/component-library)
 * [Accessible Design](https://github.com/ca-cwds/research-design/wiki/Accessible-Design)
 * [Content Strategy](https://github.com/ca-cwds/research-design/wiki/content-strategy)
