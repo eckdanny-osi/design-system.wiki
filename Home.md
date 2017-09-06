@@ -1,4 +1,4 @@
-# CWS-NS Design Vision
+# CWDS Design Vision
 
 ## Background
 
