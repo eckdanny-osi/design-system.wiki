@@ -1,6 +1,6 @@
 The application should have a consistent personality throughout. The language used on the screen, from instructions, to field descriptions, to buttons, even error messages, all convey that personality. The [content style guide](https://osicagov-my.sharepoint.com/personal/jesse_taggert_osi_ca_gov/Documents/User%20Research-Design/Content%20Strategy/Content%20Style%20Guide.docx?d=w473768f338d94167a6710a05bd927f28) should help to maintain one consistent voice throughout the application.
 
-# Persona
+# Personality
 Imagine the application as the best possible assistant a social worker could have.
 * **It is professional** – polite, respectful, familiar but not overly friendly. It is here to help you do work.
 * **It is efficient** – leading you to what you need to do as quickly as possible and staying out of your way the rest of the time.
