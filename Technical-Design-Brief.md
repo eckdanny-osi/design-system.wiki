@@ -1,6 +1,4 @@
-**[DRAFT July 7, 2017]**
-
-## Our users' environments
+## Where our users do their work
 CWDS state and county workers use equipment and have access to browsers determined either by their specific county IT department or by the state. They work from offices they work 
 in the field" visiting homes, they work from their parked car, they work while doing a visit from a hospital or courthouse.
 
