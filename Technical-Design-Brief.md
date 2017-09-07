@@ -3,7 +3,17 @@ CWDS state and county workers use equipment and have access to browsers determin
 in the field" visiting homes, they work from their parked car, they work while doing a visit from a hospital or courthouse.
 
 ## Browser Support
-CWDS design will support recent versions of modern browsers (Chrome, Firefox, Safari, Internet Explorer 11+, and Microsoft Edge).
+Browser Priority 1 (Standards compliant)
+• WebKit
+     • Chrome
+     • Safari
+     • Edge
+• Gecko
+     • Firefox
+
+Browser Priority 2 (Non-Standards compliant) 
+• Microsoft (Legacy)
+     • IE v11
 
 ## Responsive design for differing devices
 Counties and state offices provide different sizes and models of computer monitors, tablets, and smart phones to their workers.
