@@ -7,11 +7,11 @@ in the field" visiting homes, they work from their parked car, they work while d
 ## Browser Support
 CWDS design will support recent versions of modern browsers (Chrome, Firefox, Safari, Internet Explorer 11+, and Microsoft Edge).
 
-## Devices
+## Responsive design for differing devices
 Counties and state offices provide different sizes and models of computer monitors, tablets, and smart phones to their workers.
 
 We are designing a responsive application that will:
-* work best on the most common screen sizes
+* work best on common screen sizes
 * be responsive to smaller screen sizes by setting breakpoints for the display to optimize to the size detected
 *allow users to “zoom” the application while maintaining application coherence and clarity
  
@@ -20,7 +20,10 @@ CWDS design will focus on optimized design for:
 * Medium-Tablet (767 px)
 * Small-Mobile Device (450px)
 
-Later optimization will focus on best display for “extra large” monitors such as 27 inch screens or projectors as the needs are identified from county request.
+Later iterations will
+* optimize application workflows for mobile and field work
+* design for on best display for “extra large” monitors such as 27 inch screens or projectors as the needs are identified from county request.
+
 
 ## ScreenResolution
 Under Research
