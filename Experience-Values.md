@@ -45,7 +45,7 @@ As we design CWDS -NS, we will seek solutions that support the following experie
 * Show me the progress we are making (as a team, as an organization) towards our larger goals
 
 
-**Cultivate professionalism, trust, and being connected**
+**Cultivate professionalism, trust, and connectedness**
 * Interact with me feel like the professional I am. 
 * Be trustworthy, fast, and accurate to use
 * Respond to my actions crisply.
