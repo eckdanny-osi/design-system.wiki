@@ -18,7 +18,7 @@
 
 
 ## Research Process
-*[Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
+* [Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
 * Research Standards
 * Research Methods
 * Usability Testing
