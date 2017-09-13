@@ -6,7 +6,6 @@
 * [About Child Welfare](https://github.com/ca-cwds/research-design/wiki/About-Child-Welfare/)
 
 ## DesignOps
-
 * [CWDS Design System](https://github.com/ca-cwds/research-design/wiki/CWDS-Design-System)
 * [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
 * [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
@@ -19,7 +18,7 @@
 
 
 ## Research Process
-[Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
+*[Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
 * Research Standards
 * Research Methods
 * Usability Testing
