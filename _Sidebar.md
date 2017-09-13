@@ -5,20 +5,24 @@
 * [Human-centered design](https://github.com/ca-cwds/research-design/wiki/Human-centered-design)
 * [About Child Welfare](https://github.com/ca-cwds/research-design/wiki/About-Child-Welfare/)
 
-## DesignOps and Research Process
+## DesignOps
 
 * [CWDS Design System](https://github.com/ca-cwds/research-design/wiki/CWDS-Design-System)
 * [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
 * [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
 * [Component Library](https://github.com/ca-cwds/research-design/wiki/component-library)
+* [UX/UI Principles](https://github.com/ca-cwds/research-design/wiki/ux-ui-principles)
 * [Accessible Design](https://github.com/ca-cwds/research-design/wiki/Accessible-Design)
 * [Content Strategy](https://github.com/ca-cwds/research-design/wiki/content-strategy)
-* [Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
 * [Technology Approach](https://github.com/ca-cwds/research-design/wiki/Technology-Approach)
-* Doing Design
-* Usability Testing
 * Working with Core Constituents
-* From Research to Product Planning
+
+
+## Research Process
+[Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
+* Research Standards
+* Research Methods
+* Usability Testing
 
 ## The Research and Design Team
 
