@@ -50,5 +50,8 @@ Philosophy and Practice
 Slack Channels
 * `#design-ops`
 * `#front-end`
+
+Inventory of Design system components (view only)
+https://docs.google.com/spreadsheets/d/1URyC2XGJJQB4CTNwB_3ty39TiEo0zNmv6OLOnYPQnZM/edit?usp=sharing
  
  
