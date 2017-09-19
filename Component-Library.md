@@ -48,7 +48,7 @@ Philosophy and Practice
 
 ## Internal
 Slack Channels
-* `#design-wood-duck`
+* `#design-ops`
 * `#front-end`
  
  
