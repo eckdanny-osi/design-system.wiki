@@ -6,7 +6,7 @@ The DesignOps team is a virtual organization of designers and developers from ea
 * Stories are refined during twice-weekly refinement sessions (Tuesdays at 1pm and Fridays at 10am)
 * Refinement does NOT include point estimation, since there is no normalized point estimate view across the DS teams
 * DS teams can review the auction lots prior to the auction in order to gauge high-level estimates for stories they may wish to take
-* After a story is *auctioned-off* to a DS team, the DS team will include it in their refinement/planning sessions with the understanding that the story will be included in the upcoming sprint (pending agreement from the full DS team)
+* After a story is *auctioned-off* to a DS team, **the DS team will include it in their refinement/planning sessions with the understanding that the story will be included in the upcoming sprint (pending agreement from the full DS team)**
 
 ## Story Lifecycle
 * Stories typically start in the [DesignOps Backlog](https://www.pivotaltracker.com/n/projects/1963189) and include one of the following labels:
