@@ -1,13 +1,10 @@
 ## Vision
 A living, breathing framework containing decisions we’ve made for how to communicate with the world. It gives teams everything they need to know what our brand feels like across every channel.
 
-View the latest version of [our design system](https://ca-cwds.github.io/research-design/).
-
 ## Goals
 * Start small
 * Think long term, not short term
-* Establish the culture of collaboration to uphold our shared
-identity
+* Establish the culture of collaboration to uphold our shared identity
 * Be the single source of truth
 * Replace the Github Wiki for documenting our design system
 
@@ -16,4 +13,4 @@ identity
 * Ignore wood duck
 
 ## Tools
-The Design System is currently utilizing [Hologram](http://trulia.github.io/hologram/). We are currently evaluating [Fractal](http://fractal.build/) and [React Styleguidist](https://react-styleguidist.js.org/) to increase the capabilities of the system.
+Currently, the [initial version of our design system](https://ca-cwds.github.io/research-design/) implemented with [Hologram](http://trulia.github.io/hologram/) is being migrated to [the latest version of our design system](https://ca-cwds.github.io/react-wood-duck/) implemented with [Storybook](https://storybook.js.org/).
