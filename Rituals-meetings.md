@@ -1,7 +1,9 @@
 ## Meetings
-We currently have two recurring meetings on our calendars:
-* Every Wednesday: Wood Duck Design Review includes Product Owners and Dev leads: 11am-12 in “Tan”
-* Mid-Sprint Thursday: Designer Huddle on practices/process, team, etc.: 1-2pm in “Thrun”
+We currently have the following recurring meetings on our calendars:
+* **DesignOps Story Auction** (*the* **DOSA**) - **Every other Monday** (prior to end of DS Sprint) - **10am** in **Thrun**
+* **DesignOps Story Refinement** - **Every Tuesday @ 1pm** and **Every Friday @ 10am**
+* **Wood Duck Design Review** includes Product Owners and Dev leads - Every **Tuesday** - **2-3pm** in **Tan**
+* **Mid-Sprint Thursday** - Designer Huddle on practices/process, team, etc. - **Every other Thursday** - **1-2pm** in **Thrun**
 
 We are working toward having dedicated time carved out for cross-team UX Design Review/Work sessions. Currently the schedule is:
 * Intake – UX Design Review/Work Sessions every Tue & Thur 2-4pm “Intake UX Area”
@@ -14,8 +16,8 @@ We are working toward having dedicated time carved out for cross-team UX Design 
 ## Communication 
 Slack channels related to overall research and design  
 
+[#design-ops](https://ccwds.slack.com/messages/C34SC4BMF/)
 [#design-ux-research](https://ccwds.slack.com/messages/C2K8XTXDJ/)  
-[#design-wood-duck](https://ccwds.slack.com/messages/C34SC4BMF/)  
 [#content-writing](https://ccwds.slack.com/messages/C5U6KFX9U/)  
 
 And for design by digital service  
