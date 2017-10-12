@@ -11,6 +11,9 @@
 * Stories are ***moved*** into DS team backlog(s) during the Auction
 * Stories are then planned / worked in the DS team backlogs, and included in DS team sprint reviews
 
+## Auctioned Story Acceptance
+* Stories worked in DS team backlogs are to be (at least) final approved by DesignOps Product Management in conjunction with DS team Product Owner(s).
+
 ## Seeing DesignOps Stories
 * Viewing stories across the various trackers can be done with a workspace (including all relevant DS team trackers) and pinned searches.
 * Searching for "label:design-ops*" will find all DesignOps stories across the trackers in the workspace
