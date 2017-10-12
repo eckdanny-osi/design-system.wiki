@@ -1,7 +1,7 @@
 ## Vision
 A forum for the organization to track progress on goals, coordinate on team needs to create efficiency and consistency through our design system.
 
-Please visit [our backlog](https://www.pivotaltracker.com/n/projects/1963189) to see the latest progress.
+Please visit our [DesignOps Backlog](https://www.pivotaltracker.com/n/projects/1963189) to see the latest progress.
 
 ## Goals
 * Efficiency
@@ -29,7 +29,7 @@ design system
 
 1. When a need emerges for making updates to the CWDS Design System, propose it to the cross-service design team and Design Director during the weekly design review. Learn more in our [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines).
 
-2. Design Director, with team input, classify it as a Global structure, Feature/Utility or Pattern library component.
+2. Design Director, with team input, classify it as a Global structure, Feature/Utility or Component library item.
 
 3. Story added to the [DesignOps Backlog](https://www.pivotaltracker.com/n/projects/1963189)
 
