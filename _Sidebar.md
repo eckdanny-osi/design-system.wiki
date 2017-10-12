@@ -7,6 +7,7 @@
 
 ## DesignOps
 * [DesignOps Story Auction - DOSA](https://github.com/ca-cwds/research-design/wiki/DesignOps-Story-Auction-(DOSA))
+* [DesignOps Backlog](https://github.com/ca-cwds/research-design/wiki/DesignOps-Backlog)
 * [CWDS Design System](https://github.com/ca-cwds/research-design/wiki/CWDS-Design-System)
 * [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
 * [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
