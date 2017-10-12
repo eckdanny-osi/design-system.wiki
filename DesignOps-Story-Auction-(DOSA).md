@@ -19,7 +19,7 @@ The DesignOps team is a virtual organization of designers and developers from ea
 ## Auctioned Story Acceptance
 * Stories worked in DS team backlogs are to be (at least) final approved by DesignOps Product Management in conjunction with DS team Product Owner(s).
 
-## Seeing DesignOps Stories
+## Viewing DesignOps Stories
 * Viewing stories across the various trackers can be done with a workspace (including all relevant DS team trackers) and pinned searches.
 * Searching for "label:design-ops*" will find all DesignOps stories across the trackers in the workspace
 * Interesting search examples:
