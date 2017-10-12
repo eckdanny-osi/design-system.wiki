@@ -23,11 +23,11 @@ The DesignOps team is a virtual organization of designers and developers from ea
 * Viewing stories across the various trackers can be done with a workspace (including all relevant DS team trackers) and pinned searches.
 * Searching for **label:design-ops**\* will find all DesignOps stories across the trackers in the workspace
 * Interesting search examples:
-  * "state:unscheduled AND label:design-ops*" would find all DesignOps stories that have not been started
-  * "state:started AND label:design-ops*" would find all DesignOps stories that have been started
-  * "state:finished AND label:design-ops*" would find all DesignOps stories that have been finished
-  * "state:delivered AND label:design-ops*" would find all DesignOps stories that have been delivered
-  * "state:accepted AND label:design-ops*" would find all DesignOps stories that have been accepted (done)
+  * **state:unscheduled AND label:design-ops**\* would find all DesignOps stories that have **not been started**
+  * **state:started AND label:design-ops**\* would find all DesignOps stories that have been **started**
+  * **state:finished AND label:design-ops**\* would find all DesignOps stories that have been **finished**
+  * **state:delivered AND label:design-ops**\* would find all DesignOps stories that have been **delivered**
+  * **state:accepted AND label:design-ops**\* would find all DesignOps stories that have been **accepted** (done)
 
 
 
