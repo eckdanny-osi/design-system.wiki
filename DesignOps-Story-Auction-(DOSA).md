@@ -1,9 +1,12 @@
 ## Overview
 The DesignOps team is a virtual organization of designers and developers from each of the Digital Service (DS) teams in CWDS. Since DesignOps does not have dedicated staff, **design and development stories** initiated by DesignOps are executed by the individual DS teams. The DesignOps Story Auction (know as "*the **DOSA***") is where the stories are *auctioned-off* to the DS teams. 
 
-* The **DOSA** is a bi-weekly meeting (Monday @ 10am) held with the Digital Service (DS) Team service managers/product owners/designers/developers
-* The **DOSA** will be after the end of the DesignOps sprint and prior to the DS teams' sprint planning
+* The **DOSA** is a bi-weekly meeting (Monday @ 10am) prior to the DS teams' sprint planning, held with the DS Team service managers/product owners/designers/developers
 * The DesignOps Product Owner presents the **highly-coveted** lots (prioritized stories) for DS teams to sign up for
+* Stories are refined during twice-weekly refinement sessions (Tuesdays at 1pm and Fridays at 10am)
+* Refinement does NOT include point estimation, since there is no normalized point estimate view across the DS teams
+* DS teams can review the auction lots prior to the auction in order to gauge high-level estimates for stories they may wish to take
+* After a story is *auctioned-off* to a DS team, the DS team will include it in their refinement/planning sessions with the understanding that the story will be included in the upcoming sprint (pending agreement from the full DS team)
 
 ## Story Lifecycle
 * Stories typically start in the [DesignOps Backlog](https://www.pivotaltracker.com/n/projects/1963189) and include one of the following labels:
