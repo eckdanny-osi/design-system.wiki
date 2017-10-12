@@ -1,12 +1,11 @@
 ## Component Library Contribution Process
 
 - A component need or update is identified in a digital service team or in [Wood Duck](https://github.com/ca-cwds/research-design/wiki/Wood-Duck)
-- Component story is added and prioritized in the Wood Duck Backlog
-- Digital service teams work with Product Owners to determine who will take component into a Sprint
-- Component is implemented and Pull Request is opened *(Github repository for React-based component library TBD)*
-- Peer review must take place with representation from all front-end digital service teams
+- Component story is added, refined and prioritized in the [DesignOps Backlog](https://www.pivotaltracker.com/n/projects/1963189)
+- Digital service teams sign up for stories at the DesignOps Story Auction (DOSA) --OR-- by pulling stories directly from the prioritized lots in the [DesignOps Backlog](https://www.pivotaltracker.com/n/projects/1963189) 
+- Component is implemented and a Pull Request is opened [react-wood-duck](https://github.com/ca-cwds/react-wood-duck)
+- Peer review must take place with representation from all front-end digital service teams and DesignOps Product Ownership
 - Component is accepted, version of component library is incremented, and updates are documented in component library (uses, when not to use, accessibility considerations, component name token).
-- Latest version of component library is distributed via NPM
 
 ## Designing components
 
