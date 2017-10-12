@@ -1,9 +1,9 @@
-# Overview
+## Overview
 * The **DOSA** is a bi-weekly meeting (Monday @ 10am) held with the Digital Service (DS) Team service managers/product owners/designers/developers
 * The **DOSA** will be after the end of the DesignOps sprint and prior to the DS teams' sprint planning
 * The DesignOps Product Owner presents the **highly-coveted** lots (prioritized stories) for DS teams to sign up for
 
-# Story Lifecycle
+## Story Lifecycle
 * Stories typically start in the [DesignOps Backlog](https://www.pivotaltracker.com/n/projects/1963189) and include one of the following labels:
   * **design-ops design**
   * **design-ops dev**
@@ -11,7 +11,7 @@
 * Stories are ***moved*** into DS team backlog(s) during the Auction
 * Stories are then planned / worked in the DS team backlogs, and included in DS team sprint reviews
 
-# Seeing DesignOps Stories
+## Seeing DesignOps Stories
 * Viewing stories across the various trackers can be done with a workspace (including all relevant DS team trackers) and pinned searches.
 * Searching for "label:design-ops*" will find all DesignOps stories across the trackers in the workspace
 * Interesting search examples:
