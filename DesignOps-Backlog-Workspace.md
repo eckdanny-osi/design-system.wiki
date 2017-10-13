@@ -14,8 +14,8 @@ In order to see the DesignOps stories that live in the various DS team backlogs,
   - **design-ops** (general)
   - **design-ops design** (design)
   - **design-ops dev** (development)
-2. Use the Search bar at upper-right to search all projects. 
-3. For DesignOps stories, include the following in search: "label:design-ops*" (Will find all design-ops stories). You can limit to design or development by using "label:design-ops design" or "label:design-ops dev"
+2. Use the search bar at top-right of Pivotal Tracker to search against all projects. 
+3. For DesignOps stories, include the following in search: "**label:design-ops**\*" (Will find all design-ops stories). You can limit to design or development by using "label:design-ops design" or "label:design-ops dev"
 
 ## Saving a search
 1. To save a search, you can click on the vertical ellipsis at upper-right of the search results list and select "Pin search"
