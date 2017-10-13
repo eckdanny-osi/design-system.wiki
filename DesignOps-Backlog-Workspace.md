@@ -1,8 +1,8 @@
 In order to see the DesignOps stories that live in the various DS team backlogs, a **workspace** can be set up in Pivotal Tracker. Workspaces are essentially a view of multiple Pivotal Tracker projects, with searching that spans the projects in the workspace.
 
 ## Create Workspace
-1. From an existing project, click on the title at the top-left to display menu of projects
-2. At upper-right of the menu, click "Create Workspace"
+1. From an existing project, click on the title at the top-left to display menu of projects. At upper-right of the menu, click "Create Workspace"
+2. From the dashboard, click on the Workspaces tab, and click on "Create Workspace" at upper-right.
 3. Enter the name you want and click "Create"
 
 ## Add Projects You Want
