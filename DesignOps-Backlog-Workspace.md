@@ -1,0 +1,31 @@
+In order to see the DesignOps stories that live in the various DS team backlogs, a **workspace** can be set up in Pivotal Tracker. Workspaces are essentially a view of multiple Pivotal Tracker projects, with searching that spans the projects in the workspace.
+
+## Create Workspace
+1. From an existing project, click on the title at the top-left to display menu of projects
+2. At upper-right of the menu, click "Create Workspace"
+3. Enter the name you want and click "Create"
+
+## Add Projects You Want
+1. On the left side of the workspace, click "Add Projects"
+2. Click on "Choose Project to Add" and select a project you want in your workspace (Repeat for all projects you need)
+
+## View DesignOps Stories
+1. DesignOps stories are labelled with one of the following:
+  - design-ops (general)
+  - design-ops design (design)
+  - design-ops dev (development)
+2. Use the Search bar at upper-right to search all projects. 
+3. For DesignOps stories, include the following in search: "label:design-ops*" (Will find all design-ops stories). You can limit to design or development by using "label:design-ops design" or "label:design-ops dev"
+
+## Saving a search
+1. To save a search, you can click on the vertical ellipsis at upper-right of the search results list and select "Pin search"
+2. Pinned searches are refreshed each time the page is loaded, or you can click on the refresh logo at upper-right of the search results. **NOTE:** This differs from project panels, which are dynamically refreshed.
+
+## Setting up a view of major states for DesignOps stories (unscheduled, started, finished, delivered, accepted)
+1. Search for "state:unscheduled AND label:design-ops*", then Pin the search
+2. Search for "state:started AND label:design-ops*", then Pin the search
+3. Search for "state:finished AND label:design-ops*", then Pin the search
+4. Search for "state:delivered AND label:design-ops*", then Pin the search
+5. Search for "state:accepted AND label:design-ops*", then Pin the search
+6. Reorder the panels by clicking the title bar of the search results panel and drag left or right
+
