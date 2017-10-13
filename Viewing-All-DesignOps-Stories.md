@@ -1,5 +1,5 @@
 ## Background
-DesignOps stories start life in the DesignOps backlog, but they are **moved** to Digital Service (DS) Team backlogs during the **DesignOps Story Auction (DOSA)**. This means in order to see all the DesignOps stories, you need to look across each of the DS team backlogs.
+DesignOps stories start life in the DesignOps backlog, but they are **moved** to Digital Service (DS) Team backlogs during the [**DesignOps Story Auction (DOSA)**](https://github.com/ca-cwds/research-design/wiki/DesignOps-Story-Auction-(DOSA)). This means in order to see all the DesignOps stories, you need to look across each of the DS team backlogs.
 
 ## Workspaces allow you to view stories across multiple Pivotal Trackers
 In order to see the DesignOps stories that live in the various DS team backlogs, a **workspace** can be set up in Pivotal Tracker. Workspaces are essentially a view of multiple Pivotal Tracker projects, with searching that spans the projects in the workspace.
@@ -12,6 +12,9 @@ In order to see the DesignOps stories that live in the various DS team backlogs,
 ## Add Projects You Want
 1. On the left side of the workspace, click "Add Projects"
 2. Click on "Choose Project to Add" and select a project you want in your workspace (Repeat for all projects you need)
+3. Current projects needed:
+  - [**design-ops**](https://www.pivotaltracker.com/n/projects/1963189)
+  - 
 
 ## View DesignOps Stories
 1. DesignOps stories are labelled with one of the following:
