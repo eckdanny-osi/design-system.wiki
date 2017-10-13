@@ -14,7 +14,14 @@ In order to see the DesignOps stories that live in the various DS team backlogs,
 2. Click on "Choose Project to Add" and select a project you want in your workspace (Repeat for all projects you need)
 3. Current projects needed:
   - [**design-ops**](https://www.pivotaltracker.com/n/projects/1963189)
-  - 
+  - [**intake_dev**](https://www.pivotaltracker.com/n/projects/1655887)
+  - [**CALS_dev**](https://www.pivotaltracker.com/n/projects/1662141)
+  - [**Case Management**](https://www.pivotaltracker.com/n/projects/1787975)
+  - [**Case Management_Design**](https://www.pivotaltracker.com/n/projects/1943385)
+  - [**Case Management_Dev**](https://www.pivotaltracker.com/n/projects/2025809)
+  - [**Intake_Product**](https://www.pivotaltracker.com/n/projects/1995543)
+  - [**Technology Platform.1**](https://www.pivotaltracker.com/n/projects/1619261)
+  - [**HOTLINE**](https://www.pivotaltracker.com/n/projects/2034803)
 
 ## View DesignOps Stories
 1. DesignOps stories are labelled with one of the following:
