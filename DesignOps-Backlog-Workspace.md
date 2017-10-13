@@ -14,18 +14,18 @@ In order to see the DesignOps stories that live in the various DS team backlogs,
   - **design-ops** (general)
   - **design-ops design** (design)
   - **design-ops dev** (development)
-2. Use the search bar at top-right of Pivotal Tracker to search against all projects. 
+2. Use the search bar at the top-right of Pivotal Tracker to search against all projects. 
 3. For DesignOps stories, include the following in search: "**label:design-ops**\*" (Will find all design-ops stories). You can limit to design or development by using "**label:design-ops design**" or "**label:design-ops dev**"
 
 ## Saving a search
-1. To save a search, you can click on the vertical ellipsis at upper-right of the search results list and select "Pin search"
-2. Pinned searches are refreshed each time the page is loaded, or you can click on the refresh logo at upper-right of the search results. **NOTE:** This differs from project panels, which are dynamically refreshed.
+1. To save a search, you can click on the vertical ellipsis at the upper-right of the search results list and select "Pin search"
+2. Pinned searches are refreshed each time the page is loaded, or you can click on the refresh (circle with arrow) icon at the upper-right of the search results. **NOTE:** This differs from project panels, which are dynamically refreshed.
 
 ## Setting up a view of major states for DesignOps stories (unscheduled, started, finished, delivered, accepted)
-1. Search for "state:unscheduled AND label:design-ops*", then Pin the search
-2. Search for "state:started AND label:design-ops*", then Pin the search
-3. Search for "state:finished AND label:design-ops*", then Pin the search
-4. Search for "state:delivered AND label:design-ops*", then Pin the search
-5. Search for "state:accepted AND label:design-ops*", then Pin the search
-6. Reorder the panels by clicking the title bar of the search results panel and drag left or right
+1. Search for "**state:unscheduled AND label:design-ops**\*", then Pin the search
+2. Search for "**state:started AND label:design-ops**\*", then Pin the search
+3. Search for "**state:finished AND label:design-ops**\*", then Pin the search
+4. Search for "**state:delivered AND label:design-ops**\*", then Pin the search
+5. Search for "**state:accepted AND label:design-ops**\*", then Pin the search
+6. Reorder the panels by clicking the title bar of the search results panel and drag it left or right
 
