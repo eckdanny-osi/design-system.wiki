@@ -11,9 +11,9 @@ In order to see the DesignOps stories that live in the various DS team backlogs,
 
 ## View DesignOps Stories
 1. DesignOps stories are labelled with one of the following:
-  - design-ops (general)
-  - design-ops design (design)
-  - design-ops dev (development)
+  - **design-ops** (general)
+  - **design-ops design** (design)
+  - **design-ops dev** (development)
 2. Use the Search bar at upper-right to search all projects. 
 3. For DesignOps stories, include the following in search: "label:design-ops*" (Will find all design-ops stories). You can limit to design or development by using "label:design-ops design" or "label:design-ops dev"
 
