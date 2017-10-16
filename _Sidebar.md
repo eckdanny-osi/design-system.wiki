@@ -10,22 +10,23 @@
 * [DesignOps Backlog](https://github.com/ca-cwds/research-design/wiki/DesignOps-Backlog)
 * [Viewing DesignOps Stories](https://github.com/ca-cwds/research-design/wiki/Viewing-All-DesignOps-Stories)
 * [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
+
+## CWDS Pattern Library
+* [Pattern Library](https://github.com/ca-cwds/research-design/wiki/component-library)
 * [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
-* [Component Library](https://github.com/ca-cwds/research-design/wiki/component-library)
 * [UX/UI Principles](https://github.com/ca-cwds/research-design/wiki/ux-ui-principles)
 * [Accessible Design](https://github.com/ca-cwds/research-design/wiki/Accessible-Design)
 * [Content Strategy](https://github.com/ca-cwds/research-design/wiki/content-strategy)
 * [Technology Approach](https://github.com/ca-cwds/research-design/wiki/Technology-Approach)
-* Working with Core Constituents
 
 
-## Research Process
+## Research
 * [Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
 * Research Standards
 * Research Methods
 * Usability Testing
 
-## The Research and Design Team
+## The Team
 
 * [Purpose](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#purpose)
 * [Focus](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#focus)
