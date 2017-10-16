@@ -21,6 +21,7 @@ In order to see the DesignOps stories that live in the various DS team backlogs,
   - [**Intake_Product**](https://www.pivotaltracker.com/n/projects/1995543)
   - [**Technology Platform.1**](https://www.pivotaltracker.com/n/projects/1619261)
   - [**HOTLINE**](https://www.pivotaltracker.com/n/projects/2034803)
+  - [**Web**](https://www.pivotaltracker.com/n/projects/1577353)
   - [**Design-ops**](https://www.pivotaltracker.com/n/projects/1963189)
 4. Reorder as needed. The order will dictate the order for search results, so having Design-ops at the bottom will keep the long list of icebox stories at the bottom.
 
