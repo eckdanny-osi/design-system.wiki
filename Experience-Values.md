@@ -8,11 +8,13 @@ As we design CWDS, we seek solutions that support the following experiences to w
 * Help me coordinate with others who are also working my children.
 
 ## 2. Use data to make informed decisions. 
-* Guide me to enter data that is accurate and relevant Let data tell a story that is meaningful and true
+* Guide me to enter data that is accurate and relevant 
+* Let data tell a story that is meaningful and true
 * Allow me to fix inaccurate data 
 * Integrate information from other systems so that I can see the whole picture
 * Show me relevant information 
-* Allow work where and when it needs to be done. Make my fieldwork easy to do on any device
+* Allow work where and when it needs to be done. 
+* Make my fieldwork easy to do on any device
 * Give me access to information I need even when offline
 * Let me to do my work even if faced with a disability 
 * Be reliable. Save my work.
