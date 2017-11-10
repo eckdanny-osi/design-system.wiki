@@ -1,7 +1,7 @@
 DRAFT
 
 ## deletion of data principles
-* Clearly inform the user if and how they are effecting data in the database (i.e. deleting a record from the database, detaching information)
+* Clearly inform the user if and how they are effecting data in the database (i.e. deleting a record from the database, detaching information).
 * Make the user confirm destructive actions.
 ## save and autosave principles
 * Edit and save information on a card by card basis. If saving a information on a card level while filling out a form, the data is saved locally. Once the user submits the form, the data will be saved to the database.
