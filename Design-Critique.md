@@ -1,33 +1,33 @@
 "Design critique" //  "Review sessions" //  "Feedback"
 
-It goes by different names but in this context is about structured feedback given by peers and stakeholders.
+It goes by different names but in this context it is about structured feedback given by peers and stakeholders.
 
 Design critque:
 * helps improve design standards and quality across the team
-* reduces silos among design and product and dev
+* reduces silos among design, product and dev
 * increases awareness and encourages good discussion
 
 Design Critiques At CWDS
-* Weekly cross team Design Review Tuesdays at 11am, 1 hour witih facilitator. Agenda shared a few days before. 
+* Weekly cross team Design Review Tuesdays at 11am, 1 hour with facilitator. Agenda shared a few days before. 
 * Each digital service team also has their own internal design review process with Product Owner, Core Constituents and Lead Developers.
 
 
 ## Rules of engagement
 
 ### For Designers
-1. Clearly state your goal and the context. Who is the user and what are their goals in the current scenario?.
-2. Briefly mention constraints and opportunites you considered.
-3. Show something. Rallying around something visual decreases misunderstandingsn and helps get your ideas across.
-4. Provide mulitiple solutions to unfamiliar problems.
-5. State what type of feedback you need from the group. Consider your audience and what they areas they can provide feedback in.
-6. As you recevie feedback, repeat it back to ensure you have heard it correctly. You can state you will take it into consideration.
+1. Clearly state your goal and the context. Who is the user and what are their goals in the current scenario?
+2. Briefly mention constraints and opportunities you considered.
+3. Show something. Rallying around something visual decreases misunderstandings and helps get your ideas across.
+4. Provide multiple solutions to unfamiliar problems.
+5. State what type of feedback you need from the group. Consider your audience and what areas they can provide feedback in.
+6. As you receive feedback, repeat it back to ensure you have heard it correctly. You can state that you will take it into consideration.
 7. Avoid promising to incorporate every piece of feedback to please the room. Synthesize what you have heard and share what your next steps are and how you will or will not include feedback.
-8. How is this design responsive? Has accesbility needs been accounted for?  (if applicable)
+8. How is this design responsive? Has accessibility needs been accounted for (if applicable)?
 
 ### For Stakeholders and Peers
 1. Provide feedback in terms of goals met, not preferences (it’s not about what you “like” but what works for a task or other goal). 
 2. Prompt the presenter to provide context to work they present, never let a designer just say “do you like this?”
-3. Be respectful, empathatic and candid.
+3. Be respectful, empathetic and candid.
 4. Avoid trying to solve the problem for the designer. Instead ask clarifying questions..
 
 ## Further info
