@@ -2,7 +2,7 @@
 
 It goes by different names but in this context it is about structured feedback given by peers and stakeholders.
 
-Design critque:
+Design critique:
 * helps improve design standards and quality across the team
 * reduces silos among design, product and dev
 * increases awareness and encourages good discussion
