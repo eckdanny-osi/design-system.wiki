@@ -11,7 +11,7 @@
 * [Viewing DesignOps Stories](https://github.com/ca-cwds/research-design/wiki/Viewing-All-DesignOps-Stories)
 * [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
 
-## CWDS Component Library and Design
+## CWDS Component Library 
 * [Component Library](https://github.com/ca-cwds/research-design/wiki/component-library)
 * [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
 * [UX/UI Principles](https://github.com/ca-cwds/research-design/wiki/ux-ui-principles)
