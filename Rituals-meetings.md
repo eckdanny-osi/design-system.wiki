@@ -2,7 +2,7 @@
 We currently have the following recurring meetings on our calendars:
 * **DesignOps Story Auction** (*the* **DOSA**) - **Every other Monday** (prior to end of DS Sprint) - **10am** in **Thrun**
 * **DesignOps Story Refinement** - **Every Tuesday @ 1pm** and **Every Friday @ 10am**
-* **Wood Duck Design Review** includes Product Owners and Dev leads - Every **Tuesday** - **2-3pm** in **Tan**
+* **Weekly Cross-team Design Review** includes Service Managers, Product Owners and Dev leads - Every **Tuesday** - **11-3am** in **Terrell**
 * **Mid-Sprint Thursday** - Designer Huddle on practices/process, team, etc. - **Every other Thursday** - **1-2pm** in **Thrun**
 
 We are working toward having dedicated time carved out for cross-team UX Design Review/Work sessions. Currently the schedule is:
