@@ -7,7 +7,7 @@ Benefits:
 * reduces silos among design, product and dev
 * increases awareness and encourages good discussion
 
-***Design Review At CWDS***
+**Design Review At CWDS**
 * Share out work in progress across teams
 * Review specific workflows, features. components, or research findings for cross-team feedback, awareness and alignment.
 * Roles: Facilitator, Presenter, Notetaker
