@@ -10,7 +10,7 @@
 * [DesignOps Backlog](https://github.com/ca-cwds/research-design/wiki/DesignOps-Backlog)
 * [Viewing DesignOps Stories](https://github.com/ca-cwds/research-design/wiki/Viewing-All-DesignOps-Stories)
 * [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
-* [Design Critique](https://github.com/ca-cwds/research-design/wiki/Design-Critique)
+* [Design Review](https://github.com/ca-cwds/research-design/wiki/Design-Critique)
 
 ## CWDS Component Library 
 * [Component Library](https://github.com/ca-cwds/research-design/wiki/component-library)
