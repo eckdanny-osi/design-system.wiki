@@ -14,8 +14,9 @@ CWDS research and designers are organized by Service. Designers work directly wi
 
 ## Certification, Approval, and Licensing (CALS) Research and Design - Cambria Solutions
 * Liz Lin, Lead Designer
-* Jasninder Singh
 * Robert Chilton
+* Darren Lou
+* Amy Lee
 
 ## Case Management Research and Design
 * Geoff Heath, Lead Designer - *Cambria Solutions*
