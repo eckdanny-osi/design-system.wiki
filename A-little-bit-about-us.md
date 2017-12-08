@@ -29,3 +29,8 @@
 * **Best online links that represent me** - [This is Alyssa](http://thisisalyssa.com/) and [Alyssa Burke - linkedin](https://www.linkedin.com/in/alyssa-burke-3454651b/) and [MU/DAI Team Bios](https://www.mudaidesign.com/team/alyssa-burke)
 * **Why I like being part of this project** - I love the State’s devotion to the user-centric design thinking approach, the ultimate impact of the project, and the passion that emanates from such talented peers.
 * **What I do outside of the project** - Aside from design, my two other passions are health & fitness and DIY projects. Most weekends I spend my time backpacking, snowboarding, climbing. When I am not outdoors, I love working with my hands - whether it be working on my bike, improving my apartment or designing and building furniture and food puzzles for my needy cats.
+
+## Lori Stevenson
+* **Best online link that represents me** - [Lori Stevenson - linkedin](https://www.linkedin.com/in/loristevenson/) and [loristevenson.com](http://loristevenson.com) 
+* **Why I like being part of this project** - Raising my own children has really reinforced the importance of nurturing and protecting our youth. All children deserve this chance. This is such a touch-your-soul effort, much more fulfilling than most IT projects.   
+* **What I do outside of the project** - I get outdoors as much as possible; riding my horse, teaching skiing at Deer Valley Resort part-time, kayaking, cycling and mountain biking, ski mountaineering and flying. I also need a creative outlet – painting, costume design and am designing a home.
