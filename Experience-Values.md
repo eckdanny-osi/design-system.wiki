@@ -1,11 +1,11 @@
 As we design CWDS, we seek solutions that support the following experiences to workers. The following principles are based on user research and discussions with CWDS Service Managers. They are our design promise to our users.
 
 ## 1. Keep the child at the center, not the system
-* Keep me focused on how the work I am doing right now benefits children.
-* Show me how information and actions relate to the child I am serving.
-* Let me spend as much time as possible with children and families.
-* Spare me from repetitive and pointless tasks.
-* Help me coordinate with others who are also working with my children.
+* Keep me focused on how the work I am doing right now benefits children
+* Show me how information and actions relate to the child I am serving
+* Let me spend as much time as possible with children and families
+* Spare me from repetitive and pointless tasks
+* Help me coordinate with others who are also working with my children
 
 ## 2. Use data to make informed decisions 
 * Guide me to enter data that is accurate and relevant 
@@ -18,19 +18,19 @@ As we design CWDS, we seek solutions that support the following experiences to w
 * Make my fieldwork easy to do on any device
 * Give me access to information I need even when offline
 * Let me to do my work even if faced with a disability 
-* Be reliable. Save my work.
+* Be reliable. Save my work
 * Reduce my reliance on paper
 
 ## 4. Connect policy and practice. Support good social work
 * Capture patterns of actions and outcomes that tell a clear story for policy makers
-* Tell me how I am contributing to a larger goals 
+* Tell me how I am contributing to larger goals 
 * Keep me in the bounds of the law and policy 
 * Empower me to do more than the minimum required if it will improve outcomes
 
 ## 5. Cultivate professionalism, trust, and connectedness
-* Interact with me like the professional I am.
+* Interact with me like the professional I am
 * Be trustworthy, fast, and accurate 
-* Respond to my actions crisply.
+* Respond to my actions crisply
 * Make the next step clear and easy
 * Speak warmly and clearly to me
 
