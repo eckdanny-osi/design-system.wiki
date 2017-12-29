@@ -5,7 +5,7 @@ As we design CWDS, we seek solutions that support the following experiences to w
 * Show me how information and actions relate to the child I am serving.
 * Let me spend as much time as possible with children and families.
 * Spare me from repetitive and pointless tasks.
-* Help me coordinate with others who are also working my children.
+* Help me coordinate with others who are also working with my children.
 
 ## 2. Use data to make informed decisions. 
 * Guide me to enter data that is accurate and relevant 
