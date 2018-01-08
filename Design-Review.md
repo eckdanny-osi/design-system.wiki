@@ -14,7 +14,7 @@ Benefits:
 
 
 **Weekly cross team Design Review** 
-* Every Tuesday at 11am, Thrun
+* Every Tuesday at 11am, Terrell
 * A few days before the review session, design leadership and product owners decide what to review
 * Notes of highlights and decisions made shared after each session
 
