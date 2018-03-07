@@ -8,11 +8,9 @@ Throughout the life of a story, we will:
 
 DesignOps has several focused areas of work, called Swimlanes: 
 * Component library
-* Product discovery (PI) 
-* Research/Design-based (Sprint) 
-* Business SMEs
-* Feature A, Feature B, etc.
-* Organization
+* Product discovery research 
+* Design-based research 
+* Design
 
 ## Definition of ready - Research 
 Stories should specify:
