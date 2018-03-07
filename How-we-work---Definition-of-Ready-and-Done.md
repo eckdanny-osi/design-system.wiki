@@ -19,7 +19,7 @@ Stories should specify:
 * A clear need or goal
 * A "Best effort" description of the problem or question to be answered, based on the writer's understanding
 * If the story is initiated internally (by DesignOps), a hypothesis
-* Clear acceptance criteria
+* Clear, testable acceptance criteria
 * SMEs identified
 
 ****Optional, based on the nature of the story: 
@@ -48,7 +48,7 @@ Stories should specify:
 * A clear need or goal
 * A "Best effort" description of the problem or question to be answered, based on the writer's understanding
 * If the story is initiated internally (by DesignOps), a hypothesis (For Design?)
-* Clear acceptance criteria articulated in the story
+* Clear, testable acceptance criteria articulated in the story
 * SMEs identified
 
 ****Optional, based on the nature of the story: 
