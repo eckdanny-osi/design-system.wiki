@@ -1,5 +1,5 @@
 Our Definition of Ready helps us identify when a story has sufficient detail that it can be executed.
-The Definition of Done feeds development by having a story completed and approved, so it can be handed off to be built.
+The Definition of Done feeds development by designating that a story has been completed and approved, so it can be handed off to be built.
 
 Throughout the life of a story, we will: 
 * Use comments to describe progress and reasons for decisions during the process 
