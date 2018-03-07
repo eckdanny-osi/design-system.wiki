@@ -26,7 +26,7 @@ Stories should specify:
 * Recommendations
 * Project-relative value of the request
 * Background information/context/framing
-* Timeline - When is this needed? Example; Before sprint X, or PIZ
+* Timeline - When is this needed? Example: Before sprint X, or PIZ
 * Priority: Critical, High, Medium or Low
 * Identify the audience for the deliverable
 * Identify who will provide Acceptance
@@ -47,7 +47,7 @@ Stories should specify:
 Stories should specify:
 * A clear need or goal
 * A "Best effort" description of the problem or question to be answered, based on the writer's understanding
-* If the story is initiated internally (by DesignOps), a hypothesis (???)
+* If the story is initiated internally (by DesignOps), a hypothesis (For Design?)
 * Clear acceptance criteria articulated in the story
 * SMEs identified
 
@@ -55,7 +55,7 @@ Stories should specify:
 * Recommendations
 * Project-relative value of the request
 * Background information/context/framing
-* Timeline - When is this needed? Example; Before sprint X, or PIZ
+* Timeline - When is this needed? Example: Before sprint X, or PIZ
 * Priority: Critical, High, Medium or Low
 * Identify the audience for the deliverable
 * Identify who will provide Acceptance
