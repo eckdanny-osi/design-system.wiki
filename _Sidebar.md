@@ -7,6 +7,7 @@
 
 ## DesignOps
 * [DesignOps Story Auction - DOSA](https://github.com/ca-cwds/research-design/wiki/DesignOps-Story-Auction-(DOSA))
+* [DesignOps Definition of Ready/Done] (https://github.com/ca-cwds/research-design/wiki/How-we-work:-------Our-Definition-of-Ready-and-Done)
 * [DesignOps Backlog](https://github.com/ca-cwds/research-design/wiki/DesignOps-Backlog)
 * [Viewing DesignOps Stories](https://github.com/ca-cwds/research-design/wiki/Viewing-All-DesignOps-Stories)
 * [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
