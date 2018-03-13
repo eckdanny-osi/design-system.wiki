@@ -34,7 +34,6 @@
 * [Rituals/Meetings](https://github.com/ca-cwds/research-design/wiki/Rituals-meetings)
 * [Tools](https://github.com/ca-cwds/research-design/wiki/Tools)
 * [Team organization](https://github.com/ca-cwds/research-design/wiki/Research-and-Design-Team-Organization)
-* [A little bit about us](https://github.com/ca-cwds/research-design/wiki/A%20little%20bit%20about%20us)
 
 
 
