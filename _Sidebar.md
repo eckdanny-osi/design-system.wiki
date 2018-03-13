@@ -6,7 +6,6 @@
 * [About Child Welfare](https://github.com/ca-cwds/research-design/wiki/About-Child-Welfare/)
 
 ## DesignOps
-* [DesignOps Story Auction - DOSA](https://github.com/ca-cwds/research-design/wiki/DesignOps-Story-Auction-(DOSA))
 * [DesignOps Definition of Ready/Done] (https://github.com/ca-cwds/research-design/wiki/How-we-work:-------Our-Definition-of-Ready-and-Done)
 * [DesignOps Backlog](https://github.com/ca-cwds/research-design/wiki/DesignOps-Backlog)
 * [Viewing DesignOps Stories](https://github.com/ca-cwds/research-design/wiki/Viewing-All-DesignOps-Stories)
@@ -40,6 +39,8 @@
 * [Team organization](https://github.com/ca-cwds/research-design/wiki/Research-and-Design-Team-Organization)
 * [A little bit about us](https://github.com/ca-cwds/research-design/wiki/A%20little%20bit%20about%20us)
 
+## Archived
+* [DesignOps Story Auction - DOSA](https://github.com/ca-cwds/research-design/wiki/DesignOps-Story-Auction-(DOSA))
 
 
 
