@@ -40,8 +40,5 @@
 * [Team organization](https://github.com/ca-cwds/research-design/wiki/Research-and-Design-Team-Organization)
 * [A little bit about us](https://github.com/ca-cwds/research-design/wiki/A%20little%20bit%20about%20us)
 
-## Archived
-* [DesignOps Story Auction - DOSA](https://github.com/ca-cwds/research-design/wiki/DesignOps-Story-Auction-(DOSA))
-
 
 
