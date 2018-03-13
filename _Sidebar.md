@@ -7,6 +7,7 @@
 ## ScrumBan
 * [DesignOps Scrumban](https://github.com/ca-cwds/research-design/wiki/DesignOps-Scrumban)
 * [DesignOps Definition of Ready/Done](https://github.com/ca-cwds/research-design/wiki/How-we-work:-Definitions-of-Ready-and-Done)
+* [Rituals/Meetings](https://github.com/ca-cwds/research-design/wiki/Rituals-meetings)
 * [Design Review](https://github.com/ca-cwds/research-design/wiki/Design-Review)
 
 ## Component Library 
@@ -31,7 +32,6 @@
 * [Perception](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#perceive)
 * [How we work](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#how-we-work)
 * [How to work with us](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#how-to-work-with-us)
-* [Rituals/Meetings](https://github.com/ca-cwds/research-design/wiki/Rituals-meetings)
 * [Tools](https://github.com/ca-cwds/research-design/wiki/Tools)
 
 
