@@ -23,13 +23,13 @@ DesignOps has several focused areas of work, each represented as Swim lanes on o
 * A "Best effort" description of the problem or question to be answered, based on the writer's understanding
 * If the story is initiated internally (by DesignOps), a hypothesis
 * Clear, testable acceptance criteria
-* SMEs identified
+* SMEs and/or Subject Area identified
 
 ### Optional, based on the nature of the story: 
 * Recommendations
 * Project-relative value of the request
 * Background information/context/framing
-* Timeline - When is this needed? Example: Before sprint X, or PIZ
+* Timeline - When is this needed? Examples: Before sprint _X_, Before PI _Z_
 * Priority: Critical, High, Medium or Low
 * Identify the audience for the deliverable
 * Identify who will provide Acceptance
@@ -55,13 +55,13 @@ DesignOps has several focused areas of work, each represented as Swim lanes on o
 * A clear need or goal
 * A "Best effort" description of the problem or question to be answered, based on the writer's understanding
 * Clear, testable acceptance criteria articulated in the story
-* SMEs identified
+* SMEs and/or Subject Area identified
 
 ### Optional, based on the nature of the story: 
 * Recommendations
 * Project-relative value of the request
 * Background information/context/framing
-* Timeline - When is this needed? Example: Before sprint X, or PIZ
+* Timeline - When is this needed? Examples: Before sprint _X_, Before PI _Z_
 * Priority: Critical, High, Medium or Low
 * Identify the audience for the deliverable
 * Identify who will provide Acceptance
@@ -73,8 +73,7 @@ DesignOps has several focused areas of work, each represented as Swim lanes on o
 * Deliverable completed
 * Deliverable posted where the acceptor/reviewers can access it to approve
 
-***** GREGG STOPPED HERE... ***
-****Examples of Design deliverables may include:
+### Examples of Design deliverables may include:
 * Low fidelity wireframes (based on what we learned through research)
 * Medium to high fidelity wireframes
 * Annotations
