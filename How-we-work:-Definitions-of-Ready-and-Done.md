@@ -6,21 +6,23 @@ Throughout the life of a story, we will:
 * Attach artifacts to the story, for review 
 * Add links to artifacts 
 
-DesignOps has several focused areas of work, called Swimlanes: 
+DesignOps has several focused areas of work, each represented as Swim lanes on our JIRA board (https://osi-cwds.atlassian.net/secure/RapidBoard.jspa?rapidView=132): 
 * Component library
 * Product discovery research 
 * Design-based research 
 * Design
 
-## Definition of ready - Research 
-Stories should specify:
+# Research Stories (Product Discovery & Design-Based)
+
+## Definition of Ready  
+### Stories should specify:
 * A clear need or goal
 * A "Best effort" description of the problem or question to be answered, based on the writer's understanding
 * If the story is initiated internally (by DesignOps), a hypothesis
 * Clear, testable acceptance criteria
 * SMEs identified
 
-****Optional, based on the nature of the story: 
+### Optional, based on the nature of the story: 
 * Recommendations
 * Project-relative value of the request
 * Background information/context/framing
@@ -29,26 +31,30 @@ Stories should specify:
 * Identify the audience for the deliverable
 * Identify who will provide Acceptance
 
-## Definition of Done - Research stories
+## Definition of Done
+### Stories will include:
 * Internal (DesignOps) Peer review
 * B-Team/Stakeholder review
 * Deliverable completed
 * Deliverable posted where the acceptor/reviewers can access it to approve
 
-****Examples of Research deliverables may include:
+### Examples of Research deliverables may include:
 * Findings (Discovery/Learnings)
 * Outcome (facts, actionable steps, execution facts)
 * Notes
 
+***
 
-## Definition of ready - Design stories
-Stories should specify:
+# Design stories
+
+## Definition of Ready
+### Stories should specify:
 * A clear need or goal
 * A "Best effort" description of the problem or question to be answered, based on the writer's understanding
 * Clear, testable acceptance criteria articulated in the story
 * SMEs identified
 
-****Optional, based on the nature of the story: 
+### Optional, based on the nature of the story: 
 * Recommendations
 * Project-relative value of the request
 * Background information/context/framing
@@ -57,12 +63,14 @@ Stories should specify:
 * Identify the audience for the deliverable
 * Identify who will provide Acceptance
 
-## Definition of Done - Design stories
+## Definition of Done
+### Stories should include:
 * Internal (DesignOps) Peer review
 * B-Team/Stakeholder review
 * Deliverable completed
 * Deliverable posted where the acceptor/reviewers can access it to approve
 
+***** GREGG STOPPED HERE... ***
 ****Examples of Design deliverables may include:
 * Low fidelity wireframes (based on what we learned through research)
 * Medium to high fidelity wireframes
