@@ -12,6 +12,8 @@ DesignOps has several focused areas of work, each represented as Swim lanes on o
 * Design-based research 
 * Design
 
+***
+
 # Research Stories 
 (Product Discovery & Design-Based)
 
