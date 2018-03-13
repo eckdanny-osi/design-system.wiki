@@ -7,17 +7,16 @@
 ## ScrumBan
 * [DesignOps Scrumban](https://github.com/ca-cwds/research-design/wiki/DesignOps-Scrumban)
 * [DesignOps Definition of Ready/Done](https://github.com/ca-cwds/research-design/wiki/How-we-work:-Definitions-of-Ready-and-Done)
-* [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
 * [Design Review](https://github.com/ca-cwds/research-design/wiki/Design-Review)
 
 ## Component Library 
 * [Component Library](https://github.com/ca-cwds/research-design/wiki/component-library)
+* [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
 * [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
 * [UX/UI Principles](https://github.com/ca-cwds/research-design/wiki/ux-ui-principles)
 * [Accessible Design](https://github.com/ca-cwds/research-design/wiki/Accessible-Design)
 * [Content Strategy](https://github.com/ca-cwds/research-design/wiki/content-strategy)
 * [Technology Approach](https://github.com/ca-cwds/research-design/wiki/Technology-Approach)
-
 
 ## Research
 * [Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
