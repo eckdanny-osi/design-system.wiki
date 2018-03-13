@@ -6,6 +6,7 @@
 * [About Child Welfare](https://github.com/ca-cwds/research-design/wiki/About-Child-Welfare/)
 
 ## DesignOps
+* [DesignOps Scrumban](https://github.com/ca-cwds/research-design/wiki/DesignOps-Scrumban)
 * [DesignOps Definition of Ready/Done](https://github.com/ca-cwds/research-design/wiki/How-we-work:-Definitions-of-Ready-and-Done)
 * [DesignOps Backlog](https://github.com/ca-cwds/research-design/wiki/DesignOps-Backlog)
 * [Viewing DesignOps Stories](https://github.com/ca-cwds/research-design/wiki/Viewing-All-DesignOps-Stories)
