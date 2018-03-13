@@ -7,8 +7,6 @@
 ## ScrumBan
 * [DesignOps Scrumban](https://github.com/ca-cwds/research-design/wiki/DesignOps-Scrumban)
 * [DesignOps Definition of Ready/Done](https://github.com/ca-cwds/research-design/wiki/How-we-work:-Definitions-of-Ready-and-Done)
-* [DesignOps Backlog](https://github.com/ca-cwds/research-design/wiki/DesignOps-Backlog)
-* [Viewing DesignOps Stories](https://github.com/ca-cwds/research-design/wiki/Viewing-All-DesignOps-Stories)
 * [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
 * [Design Review](https://github.com/ca-cwds/research-design/wiki/Design-Review)
 
