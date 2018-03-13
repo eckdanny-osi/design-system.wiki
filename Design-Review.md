@@ -1,4 +1,4 @@
-"Design critique" //  "Review sessions" //  "Feedback"
+"Design critique"... "Review sessions"... "Feedback"...
 
 It goes by different names but in this context it is about structured feedback given by peers and stakeholders.
 
@@ -7,7 +7,7 @@ Benefits:
 * reduces silos among design, product and dev
 * increases awareness and encourages good discussion
 
-**Design Review **
+## Design Review 
 * Share out work in progress across teams
 * Review specific workflows, features. components, or research findings for cross-team feedback, awareness and alignment.
 * Roles: Facilitator, Presenter, Notetaker
