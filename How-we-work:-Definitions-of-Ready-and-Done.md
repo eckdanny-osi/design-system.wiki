@@ -15,7 +15,7 @@ DesignOps has several focused areas of work, each represented as Swim lanes on o
 ***
 
 # Research Stories 
-(Product Discovery & Design-Based)
+(Product Discovery Research & Design-Based Research)
 
 ## Definition of Ready  
 ### Stories should specify:
