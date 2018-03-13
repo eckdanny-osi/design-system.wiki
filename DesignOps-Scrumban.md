@@ -13,4 +13,4 @@ We will be working several queues or swim lanes that are currently based on high
 We observe the same cadence as the other Digital Service teams: 2 week sprints
 
 ## Ceremonies / Sessions
-View our schedule of ceremonies & sessions [here]()
+View our schedule of ceremonies & sessions [here](https://github.com/ca-cwds/research-design/wiki/Ceremonies,-Sessions-&-Communication-Channels)
