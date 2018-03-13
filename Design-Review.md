@@ -7,19 +7,10 @@ Benefits:
 * reduces silos among design, product and dev
 * increases awareness and encourages good discussion
 
-**Design Review At CWDS**
+**Design Review **
 * Share out work in progress across teams
 * Review specific workflows, features. components, or research findings for cross-team feedback, awareness and alignment.
 * Roles: Facilitator, Presenter, Notetaker
-
-
-**Weekly cross team Design Review** 
-* Every Tuesday at 11am, Terrell
-* A few days before the review session, design leadership and product owners decide what to review
-* Notes of highlights and decisions made shared after each session
-
-(Each digital service team also has their own internal design review process with Product Owner, Core Constituents and Lead Developers.)
-
 
 ## Rules of engagement
 
