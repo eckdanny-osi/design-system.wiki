@@ -1,6 +1,5 @@
 ## CWDS DesignOps 
 * [Vision](https://github.com/ca-cwds/research-design/wiki)
-* [Organization](https://github.com/ca-cwds/research-design/wiki/wood-duck)
 * [Experience Values](https://github.com/ca-cwds/research-design/wiki/Experience-Values)
 * [Human-centered design](https://github.com/ca-cwds/research-design/wiki/Human-centered-design)
 * [About Child Welfare](https://github.com/ca-cwds/research-design/wiki/About-Child-Welfare/)
