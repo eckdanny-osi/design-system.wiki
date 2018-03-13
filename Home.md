@@ -6,7 +6,7 @@ The people working in the state, county, and tribal areas of CA are the people w
 
 CWS CARES will replace multiple, disjointed state and county systems currently in use, including the statewide CWS/Case Management System that was created in 1997. 
 
-## Goals
+## Vision
 
 We will design solutions that that:
 * Meet user needs based on primary user research and feedback from county and tribal workers
@@ -22,5 +22,20 @@ The design will keep simple things simple and make complex things understandable
 CWS CARES will be one of the best child welfare decision-making tools in the nation. We will share the research insights that lead to our design decisions as well as resulting the principles, design system, and solutions. We invite other states to use and build on our work.
 
 We believe that government can build excellent user-centered digital services.
+
+## Goals
+* Efficiency
+* Consistency
+* Foster Design System thinking
+* Continue to establish what’s there and what’s missing
+* Determine areas to contribute to the living framework
+where decisions live
+* Collect and document decisions in living framework
+* Provide priority of needs across design system
+(components, patterns, visual language, etc)
+* Establish a governance model
+* Include a voice from all service teams
+* Support Digital Service Teams
+* Maintain and foster growth of the design system
 
 
