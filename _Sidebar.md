@@ -1,11 +1,11 @@
-## CWDS Research and Design
+## CWDS DesignOps 
 * [Vision](https://github.com/ca-cwds/research-design/wiki)
-* [Wood Duck](https://github.com/ca-cwds/research-design/wiki/wood-duck)
+* [Organization](https://github.com/ca-cwds/research-design/wiki/wood-duck)
 * [Experience Values](https://github.com/ca-cwds/research-design/wiki/Experience-Values)
 * [Human-centered design](https://github.com/ca-cwds/research-design/wiki/Human-centered-design)
 * [About Child Welfare](https://github.com/ca-cwds/research-design/wiki/About-Child-Welfare/)
 
-## DesignOps
+## ScrumBan
 * [DesignOps Scrumban](https://github.com/ca-cwds/research-design/wiki/DesignOps-Scrumban)
 * [DesignOps Definition of Ready/Done](https://github.com/ca-cwds/research-design/wiki/How-we-work:-Definitions-of-Ready-and-Done)
 * [DesignOps Backlog](https://github.com/ca-cwds/research-design/wiki/DesignOps-Backlog)
