@@ -1,6 +1,8 @@
 Our Definition of Ready helps us identify when a story has sufficient detail that it can be executed.
 The Definition of Done feeds development by designating that a story has been completed and approved, so it can be handed off to be built.
 
+Because our work includes Design, Research, and Component Library development, we have slightly different Definitions of Ready and Done for each.
+
 Throughout the life of a story, we will: 
 * Use comments to describe progress and reasons for decisions during the process 
 * Attach artifacts to the story, for review 
