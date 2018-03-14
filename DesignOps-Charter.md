@@ -1,17 +1,11 @@
-
-
-
-
-
-
 ## [Purpose](#purpose)
 
-**The UX Design Team works with Product and Engineering to create effective user-centered solutions for CA Child Welfare Digital Services.**
+**DesignOps works with Product and Engineering to create effective user-centered solutions for CA Child Welfare Digital Services.**
 
 We work collaboratively to ensure we create a flexible design system that allows all product teams move faster. 
 
-**The UX Design Team models how government can iteratively design and build user-centered, effective digital services.**
-Not only do we deliver solutions for CWDS-NS, we model our process to our colleagues at CWDS, and all state and federal government. 
+**DesignOps models how government can iteratively design and build user-centered, effective digital services.**
+Not only do we deliver solutions for CWS-CARES, we model our process to our colleagues at CWDS, and all state and federal government. 
 
 We work in the open and tell about our process, our wins, and our lessons learned.
 
