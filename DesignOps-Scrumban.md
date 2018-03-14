@@ -1,5 +1,5 @@
 # Overview
-DesignOps is using [ScrumBan](https://www.agilealliance.org/what-is-scrumban/). 
+DesignOps is using [ScrumBan](https://www.agilealliance.org/what-is-scrumban/), which is essentially Kanban work queues with Scrum ceremonies (oversimplified). 
 
 ## Swim Lanes
 We will be working several queues or swim lanes that are currently based on high-level discipline:
