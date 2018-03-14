@@ -1,4 +1,4 @@
-As we design CWDS, we seek solutions that support the following experiences to workers. The following principles are based on user research and discussions with CWDS Service Managers. They are our design promise to our users.
+As we design CWS-CARES, we seek solutions that support the following experiences to workers. The following principles are based on user research and discussions with CWDS Service Managers. They are our design promise to our users.
 
 ## 1. Keep the child at the center, not the system
 * Keep me focused on how the work I am doing right now benefits children
