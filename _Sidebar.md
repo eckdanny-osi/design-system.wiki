@@ -1,38 +1,38 @@
-## CWDS DesignOps 
-* [Design Vision](https://github.com/ca-cwds/research-design/wiki)
-* [Experience Values](https://github.com/ca-cwds/research-design/wiki/Experience-Values)
-* [Human-centered design](https://github.com/ca-cwds/research-design/wiki/Human-centered-design)
-* [About Child Welfare](https://github.com/ca-cwds/research-design/wiki/About-Child-Welfare/)
+## CWDS DesignOps
+
+* [Experience Values](Experience-Values.md)
+* [Human-centered design](Human-centered-design.md)
+* [About Child Welfare](About-Child-Welfare/.md)
 
 ## ScrumBan
-* [DesignOps Scrumban](https://github.com/ca-cwds/research-design/wiki/DesignOps-Scrumban)
-* [DesignOps Definition of Ready/Done](https://github.com/ca-cwds/research-design/wiki/How-we-work:-Definitions-of-Ready-and-Done)
-* [Ceremonies, Sessions, and Communication Channels](https://github.com/ca-cwds/research-design/wiki/Ceremonies,-Sessions-&-Communication-Channels)
-* [Design Review](https://github.com/ca-cwds/research-design/wiki/Design-Review)
 
-## Component Library 
-* [Component Library](https://github.com/ca-cwds/research-design/wiki/component-library)
-* [Contribution Guidelines](https://github.com/ca-cwds/research-design/wiki/Contribution-Guidelines)
-* [Technical Design Brief](https://github.com/ca-cwds/research-design/wiki/Technical-Design-Brief)
-* [UX/UI Principles](https://github.com/ca-cwds/research-design/wiki/ux-ui-principles)
-* [Accessible Design](https://github.com/ca-cwds/research-design/wiki/Accessible-Design)
-* [Content Strategy](https://github.com/ca-cwds/research-design/wiki/content-strategy)
-* [Technology Approach](https://github.com/ca-cwds/research-design/wiki/Technology-Approach)
+* [DesignOps Scrumban](DesignOps-Scrumban.md)
+* [DesignOps Definition of Ready/Done](How-we-work:-Definitions-of-Ready-and-Done.md)
+* [Ceremonies, Sessions, and Communication Channels](Ceremonies.md,-Sessions-&-Communication-Channels)
+* [Design Review](Design-Review.md)
+
+## Component Library
+
+* [Component Library](component-library.md)
+* [Contribution Guidelines](Contribution-Guidelines.md)
+* [Technical Design Brief](Technical-Design-Brief.md)
+* [UX/UI Principles](ux-ui-principles.md)
+* [Accessible Design](Accessible-Design.md)
+* [Content Strategy](content-strategy.md)
+* [Technology Approach](Technology-Approach.md)
 
 ## Research
-* [Conducting Discovery Research](https://github.com/ca-cwds/research-design/wiki/Discovery-Research)
+
+* [Conducting Discovery Research](Discovery-Research.md)
 * Research Standards
 * Research Methods
 * Usability Testing
 
 ## The Team
 
-* [Purpose](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#purpose)
-* [Focus](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#focus)
-* [Perception](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#perceive)
-* [How we work](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#how-we-work)
-* [How to work with us](https://github.com/ca-cwds/research-design/wiki/Design-Team-Charter#how-to-work-with-us)
-* [Tools](https://github.com/ca-cwds/research-design/wiki/Tools)
-
-
-
+* [Purpose](Design-Team-Charter#purpose.md)
+* [Focus](Design-Team-Charter#focus.md)
+* [Perception](Design-Team-Charter#perceive.md)
+* [How we work](Design-Team-Charter#how-we-work.md)
+* [How to work with us](Design-Team-Charter#how-to-work-with-us.md)
+* [Tools](Tools.md)
