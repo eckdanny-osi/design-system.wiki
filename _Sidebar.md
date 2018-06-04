@@ -2,7 +2,7 @@
 
 * [Experience Values](Experience-Values.md)
 * [Human-centered design](Human-centered-design.md)
-* [About Child Welfare](About-Child-Welfare/.md)
+* [About Child Welfare](about-child-welfare.md)
 
 ## ScrumBan
 
