@@ -7,8 +7,8 @@
 ## ScrumBan
 
 * [DesignOps Scrumban](DesignOps-Scrumban)
-* [DesignOps Definition of Ready/Done](How-we-work:-Definitions-of-Ready-and-Done)
-* [Ceremonies, Sessions, and Communication Channels](Ceremonies,-Sessions-&-Communication-Channels)
+* [DesignOps Definition of Ready/Done](Definition-of-Ready-and-Done)
+* [Ceremonies, Sessions, and Communication Channels](Ceremonies-Sessions-and-Communication-Channels)
 * [Design Review](Design-Review)
 
 ## Component Library
