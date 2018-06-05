@@ -1,6 +1,5 @@
 ---
-layout: post
-title: YAML Title Hack
+key: value
 ---
 
 # CWDS / CWS-CARES Design Vision
