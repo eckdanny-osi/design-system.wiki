@@ -1,3 +1,8 @@
+---
+layout: post
+title: YAML Title Hack
+---
+
 # CWDS / CWS-CARES Design Vision
 
 ## Background
