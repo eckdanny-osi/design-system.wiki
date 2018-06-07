@@ -1,15 +1,10 @@
-key: value
----
-
-# CWDS / CWS-CARES Design Vision
-
-## Background
+### Background
 
 The people working in the state, county, and tribal areas of CA are the people we entrust to respond to, protect, and maintain the safety, well being, and home permanency of CA's at risk children. At Child Welfare Digital Services (CWDS) we are redesigning the tools that help these case workers, social workers, home approval and licensing workers, and administrative staff who do this work. When we increase the time social workers and other professionals interact with the children in the child welfare system, it leads to better outcomes for children. We aim to do that by designing more efficient tools.
 
 CWS-CARES will replace multiple, disjointed state and county systems currently in use, including the statewide CWS/Case Management System that was created in 1997. 
 
-## Vision
+### Vision
 
 We will design solutions that that:
 * Meet user needs based on primary user research and feedback from county and tribal workers
@@ -26,7 +21,7 @@ CWS-CARES will be one of the best child welfare decision-making tools in the nat
 
 We believe that government can build excellent user-centered digital services.
 
-## Goals
+### Goals
 * Efficiency
 * Consistency
 * Foster Design System thinking
